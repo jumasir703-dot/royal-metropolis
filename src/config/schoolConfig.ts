@@ -1,3 +1,5 @@
+import managerPortraitEnhanced from '@/src/assets/images/manager_portrait_enhanced_1796060870584.jpg';
+
 export type StageKey =
   | 'pre-primary'
   | 'lower-primary'
@@ -78,7 +80,7 @@ export const SCHOOL_CONFIG = {
   /**
    * 2027 Official Fee Structure PDF path.
    */
-  FEE_STRUCTURE_URL: '/api/fee-structure-pdf',
+  FEE_STRUCTURE_URL: '/assets/aistudio/RMA_Fee_Structures_2027_final_2_2922a24c.pdf',
 
   /**
    * Google Maps Embed URL centered on Royal Metropolis School in Konate, Kenya,
@@ -142,9 +144,9 @@ export const SCHOOL_CONFIG = {
       objectPosition: '50% 15%',
     },
     manager: {
-      src: '/assets/aistudio/manager_moses_benecha.jpg',
-      alt: 'Sir Benecha Moses, School Manager at Royal Metropolis School, addressing parents',
-      objectPosition: '50% 12%',
+      src: managerPortraitEnhanced,
+      alt: 'Sir Benecha Moses, School Manager at Royal Metropolis School',
+      objectPosition: '50% 15%',
     },
     classroom: {
       src: '/assets/aistudio/enhanced_ict_students.jpg',
@@ -165,10 +167,10 @@ export const SCHOOL_CONFIG = {
       caption: 'Dedicated Educators & Mentors',
     },
     clubs: {
-      src: '/assets/aistudio/enhanced_ict_session.jpg',
-      alt: 'Learners building coding and computer skills during practical lab sessions',
-      objectPosition: '50% 45%',
-      caption: 'Innovation & Tech Clubs',
+      src: '/assets/aistudio/WhatsApp_Image_2026-11-30_at_8.38.59_PM_42780f40.jpeg',
+      alt: 'Junior School boys in neat school uniform standing alongside their teacher in the campus courtyard',
+      objectPosition: '50% 30%',
+      caption: 'Junior School Mentorship & Discipline',
     },
     boarding: {
       src: '/assets/aistudio/enhanced_boarding_dorm.jpg',
@@ -181,6 +183,18 @@ export const SCHOOL_CONFIG = {
       alt: 'Fleet of four yellow Royal Metropolis School buses lined up for transport and field trips',
       objectPosition: '50% 55%',
       caption: 'Dedicated Fleet for Transport & Excursions',
+    },
+    graduationWalk: {
+      src: '/assets/aistudio/WhatsApp_Image_2026-11-30_at_8.39.02_PM__1__05cc354e.jpeg',
+      alt: 'Graduating learners in academic gowns marching across the school lawn accompanied by teachers',
+      objectPosition: '50% 35%',
+      caption: 'Graduation Procession & Milestone Awards',
+    },
+    graduationCeremony: {
+      src: '/assets/aistudio/WhatsApp_Image_2026-11-30_at_8.39.01_PM__2__4bbb255b.jpeg',
+      alt: 'Young graduates seated under white ceremony tents with teachers at Royal Metropolis School',
+      objectPosition: '50% 45%',
+      caption: 'Annual Graduation Ceremony Celebration',
     },
     virtualTourPoster: {
       src: '/assets/aistudio/enhanced_campus_block.jpg',
@@ -229,6 +243,30 @@ export const SCHOOL_CONFIG = {
         caption: 'United Faculty Team',
       },
       {
+        src: '/assets/aistudio/WhatsApp_Image_2026-11-30_at_8.38.59_PM_42780f40.jpeg',
+        alt: 'Junior School boys in grey school uniforms standing with their educator in the courtyard',
+        caption: 'Junior School Mentorship',
+        objectPosition: '50% 30%',
+      },
+      {
+        src: '/assets/aistudio/WhatsApp_Image_2026-11-30_at_8.39.01_PM__2__4bbb255b.jpeg',
+        alt: 'Graduates seated under ceremony tents during the Graduation Ceremony',
+        caption: 'Graduation Ceremony',
+        objectPosition: '50% 45%',
+      },
+      {
+        src: '/assets/aistudio/WhatsApp_Image_2026-11-30_at_8.39.02_PM__1__05cc354e.jpeg',
+        alt: 'Graduating class walking in procession with teachers on campus lawn',
+        caption: 'Graduation Procession',
+        objectPosition: '50% 35%',
+      },
+      {
+        src: '/assets/aistudio/WhatsApp_Image_2026-11-30_at_8.39.02_PM_1f2c5a2b.jpeg',
+        alt: 'Pre-Primary graduates seated under festive tents with school faculty',
+        caption: 'Celebrating Young Achievers',
+        objectPosition: '50% 45%',
+      },
+      {
         src: '/assets/aistudio/enhanced_bus_fleet.jpg',
         alt: 'Four school buses ready for departure',
         caption: 'Regional Bus Routes',
@@ -264,8 +302,8 @@ export const SCHOOL_CONFIG = {
         alt: 'Royal Metropolis School learners welcoming families on campus',
       },
       {
-        src: '/assets/aistudio/enhanced_ict_lab.jpg',
-        alt: 'Computer lab prepared for incoming Junior School learners',
+        src: '/assets/aistudio/WhatsApp_Image_2026-11-30_at_8.38.59_PM_42780f40.jpeg',
+        alt: 'Junior School boys in uniform with their teacher in the campus courtyard',
       },
       {
         src: '/assets/aistudio/enhanced_school_bus.jpg',
@@ -375,9 +413,9 @@ export const SCHOOL_CONFIG = {
         statementIsPlaceholder: false,
         contactIsPlaceholder: false,
         image: {
-          src: '/assets/aistudio/manager_moses_benecha.jpg',
+          src: managerPortraitEnhanced,
           alt: 'Sir Benecha Moses, School Manager of Royal Metropolis School',
-          objectPosition: '50% 12%',
+          objectPosition: '50% 15%',
         },
       },
     ] as LeaderEntry[],

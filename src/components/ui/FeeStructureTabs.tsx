@@ -15,10 +15,7 @@ import {
   FEE_STRUCTURE_2027,
   type FeeLineItem,
 } from '@/src/config/feeStructure';
-import {
-  FeeStructureModal,
-  downloadFeeStructurePdf,
-} from '@/src/components/ui/FeeStructureModal';
+import { FeeStructureModal } from '@/src/components/ui/FeeStructureModal';
 
 type FeeTabKey = 'day' | 'boarding' | 'other' | 'transport';
 
@@ -104,16 +101,30 @@ export const FeeStructureTabs: React.FC = () => {
   const [activeTab, setActiveTab] = useState<FeeTabKey>('day');
   const [routeQuery, setRouteQuery] = useState('');
   const [pdfModalOpen, setPdfModalOpen] = useState(false);
-  const [downloading, setDownloading] = useState(false);
+  const [downloadHref, setDownloadHref] = useState<string>(
+    FEE_STRUCTURE_2027.pdfStaticPath
+  );
 
-  const handleDownloadPdf = async () => {
-    setDownloading(true);
-    try {
-      await downloadFeeStructurePdf();
-    } finally {
-      setDownloading(false);
-    }
-  };
+  React.useEffect(() => {
+    let active = true;
+    fetch(FEE_STRUCTURE_2027.pdfPath, { method: 'HEAD' })
+      .then((res) => {
+        const contentType = res.headers.get('content-type') || '';
+        if (
+          active &&
+          res.ok &&
+          contentType.toLowerCase().includes('application/pdf')
+        ) {
+          setDownloadHref(`${FEE_STRUCTURE_2027.pdfPath}?download=1`);
+        }
+      })
+      .catch(() => {
+        // Keep static asset path as guaranteed binary PDF download
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const filteredTransportTiers = useMemo(() => {
     const q = routeQuery.trim().toLowerCase();
@@ -152,17 +163,14 @@ export const FeeStructureTabs: React.FC = () => {
             <FileText className="w-4 h-4" aria-hidden="true" />
             <span>View Full PDF</span>
           </button>
-          <button
-            type="button"
-            onClick={handleDownloadPdf}
-            disabled={downloading}
-            className="inline-flex items-center gap-2 min-h-[44px] px-5 py-2 rounded-full rm-gradient text-sm font-semibold text-white shadow-sm hover:opacity-95 transition-opacity cursor-pointer disabled:opacity-60"
+          <a
+            href={downloadHref}
+            download="Royal_Metropolis_Fee_Structure_2027.pdf"
+            className="inline-flex items-center gap-2 min-h-[44px] px-5 py-2 rounded-full rm-gradient text-sm font-semibold text-white shadow-sm hover:brightness-105 transition-all"
           >
             <Download className="w-4 h-4" aria-hidden="true" />
-            <span>
-              {downloading ? 'Downloading...' : 'Download Fee Structure (PDF)'}
-            </span>
-          </button>
+            <span>Download Fee Structure (PDF)</span>
+          </a>
         </div>
       </div>
 
@@ -434,6 +442,8 @@ export const FeeStructureTabs: React.FC = () => {
     <FeeStructureModal
       isOpen={pdfModalOpen}
       onClose={() => setPdfModalOpen(false)}
+      pdfViewUrl={FEE_STRUCTURE_2027.pdfStaticPath}
+      downloadHref={downloadHref}
     />
     </>
   );

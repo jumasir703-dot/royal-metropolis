@@ -37,7 +37,7 @@ interface ApplicationFormSectionProps {
 const STEPS: StepItem[] = [
   { id: 0, title: 'Learner' },
   { id: 1, title: 'Guardian' },
-  { id: 2, title: 'Preferences' },
+  { id: 2, title: 'Interview' },
   { id: 3, title: 'Documents' },
   { id: 4, title: 'Review' },
 ];
@@ -79,6 +79,9 @@ function createInitialForm(defaultGrade: string): ApplicationPayload {
     preferredIntakeTerm: 'Term 1 (January 2027)',
     referralSource: '',
     preferredVisitDate: '',
+    preferredInterviewSlot: 'Morning (8:30 am – 11:00 am)',
+    interviewMode: 'In-Person Campus Interview (Konate)',
+    interviewNotes: '',
 
     documents: {
       birthCertificate: null,
@@ -376,6 +379,11 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
               <p>
                 <strong>Parent / Guardian:</strong> {form.parentFullName} ({form.phone})
               </p>
+              <p>
+                <strong>Student Interview:</strong>{' '}
+                {form.preferredVisitDate || 'Date to be confirmed'} ·{' '}
+                {form.preferredInterviewSlot} ({form.interviewMode})
+              </p>
             </div>
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3 no-print">
@@ -391,7 +399,7 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
               <Button
                 href={buildWhatsAppUrl(
                   SCHOOL_CONFIG.contact.whatsappNumber,
-                  `Hello Royal Metropolis, I have submitted an admission application for ${form.learnerFullName} (${form.gradeApplyingFor}). Reference number: ${result.referenceNumber}.`
+                  `Hello Royal Metropolis, I have submitted an admission application for ${form.learnerFullName} (${form.gradeApplyingFor}). Reference number: ${result.referenceNumber}. Preferred student interview: ${form.preferredVisitDate || 'To be confirmed'} (${form.preferredInterviewSlot}).`
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -418,6 +426,23 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
             noValidate
             className="mt-10 rounded-xl bg-[#F6FAF8] border border-[#DCE8E2] p-6 sm:p-8 lg:p-10 shadow-[0_14px_40px_-16px_rgba(7,27,58,0.12)]"
           >
+            {/* Student Interview Information Banner */}
+            <div className="mb-6 rounded-xl bg-white border border-[#DCE8E2] p-4 sm:p-5">
+              <p className="text-xs font-bold uppercase tracking-[0.12em] text-[#0E8A8F]">
+                Student Interview & Placement Assessment
+              </p>
+              <p className="mt-1 text-sm text-[#314158] leading-relaxed">
+                Every applicant attends a friendly, age-appropriate{' '}
+                <strong className="text-[#071B3A]">Student Interview</strong>{' '}
+                (oral interaction &amp; readiness check for Pre-Primary; English,
+                Kiswahili &amp; Mathematics placement assessment for Primary and
+                Junior School) held Monday–Friday (8:00 am–3:30 pm) and
+                Saturday mornings (8:30 am–12:00 pm) at Konate campus. Please
+                bring a birth certificate copy and previous school report card
+                where applicable.
+              </p>
+            </div>
+
             {draftRestored && (
               <div className="mb-6 rounded-lg bg-white border border-[#DCE8E2] px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[#314158]">
                 <span>Your saved application draft has been restored.</span>
@@ -810,12 +835,18 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
               </div>
             )}
 
-            {/* STEP 3: PREFERENCES */}
+            {/* STEP 3: ENROLMENT & STUDENT INTERVIEW */}
             {step === 2 && (
               <div className="space-y-5">
-                <h3 className="font-display text-xl font-bold text-[#071B3A]">
-                  3. Enrolment & Visit Preferences
-                </h3>
+                <div>
+                  <h3 className="font-display text-xl font-bold text-[#071B3A]">
+                    3. Enrolment &amp; Student Interview Scheduling
+                  </h3>
+                  <p className="mt-1 text-sm text-[#475870]">
+                    Select your learning option and preferred date/time for the
+                    learner’s placement interview.
+                  </p>
+                </div>
 
                 <div className="grid sm:grid-cols-2 gap-5">
                   {SCHOOL_CONFIG.BOARDING_OFFERED && (
@@ -890,6 +921,73 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                   </FormField>
 
                   <FormField
+                    id="preferredVisitDate"
+                    label="Preferred Student Interview Date (Optional)"
+                    hint="Monday to Saturday; admissions will confirm your slot."
+                  >
+                    <input
+                      id="preferredVisitDate"
+                      type="date"
+                      value={form.preferredVisitDate}
+                      onChange={(e) =>
+                        updateField('preferredVisitDate', e.target.value)
+                      }
+                      className={inputBaseClass}
+                    />
+                  </FormField>
+
+                  <FormField
+                    id="preferredInterviewSlot"
+                    label="Preferred Interview Time Slot"
+                  >
+                    <select
+                      id="preferredInterviewSlot"
+                      value={form.preferredInterviewSlot}
+                      onChange={(e) =>
+                        updateField('preferredInterviewSlot', e.target.value)
+                      }
+                      className={inputBaseClass}
+                    >
+                      <option value="Morning (8:30 am – 11:00 am)">
+                        Morning (8:30 am – 11:00 am)
+                      </option>
+                      <option value="Midday (11:30 am – 1:30 pm)">
+                        Midday (11:30 am – 1:30 pm)
+                      </option>
+                      <option value="Afternoon (2:00 pm – 3:30 pm)">
+                        Afternoon (2:00 pm – 3:30 pm)
+                      </option>
+                      <option value="Saturday Morning (8:30 am – 12:00 pm)">
+                        Saturday Morning (8:30 am – 12:00 pm)
+                      </option>
+                    </select>
+                  </FormField>
+
+                  <FormField
+                    id="interviewMode"
+                    label="Student Interview Format"
+                  >
+                    <select
+                      id="interviewMode"
+                      value={form.interviewMode}
+                      onChange={(e) =>
+                        updateField('interviewMode', e.target.value)
+                      }
+                      className={inputBaseClass}
+                    >
+                      <option value="In-Person Campus Interview (Konate)">
+                        In-Person Campus Interview &amp; Placement (Konate)
+                      </option>
+                      <option value="Oral Readiness Assessment (Pre-Primary)">
+                        Oral Readiness Chat (Pre-Primary PP1–PP2)
+                      </option>
+                      <option value="Phone Pre-Screening + Campus Interview">
+                        Phone Pre-Screening Followed by Campus Interview
+                      </option>
+                    </select>
+                  </FormField>
+
+                  <FormField
                     id="referralSource"
                     label="How Did You Hear About Us"
                     required
@@ -916,17 +1014,18 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                   </FormField>
 
                   <FormField
-                    id="preferredVisitDate"
-                    label="Preferred Campus Visit Date (Optional)"
-                    hint="Monday to Saturday during school hours."
+                    id="interviewNotes"
+                    label="Student Interview Readiness / Notes (Optional)"
+                    className="sm:col-span-2"
                   >
-                    <input
-                      id="preferredVisitDate"
-                      type="date"
-                      value={form.preferredVisitDate}
+                    <textarea
+                      id="interviewNotes"
+                      rows={2}
+                      value={form.interviewNotes}
                       onChange={(e) =>
-                        updateField('preferredVisitDate', e.target.value)
+                        updateField('interviewNotes', e.target.value)
                       }
+                      placeholder="e.g. Learner's strongest subjects, co-curricular interests, or comfort needs during the interview"
                       className={inputBaseClass}
                     />
                   </FormField>
@@ -1151,9 +1250,17 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                         </dd>
                       </div>
                       <div>
-                        <dt className="text-xs text-[#5C6F87]">Campus Visit Date</dt>
+                        <dt className="text-xs text-[#5C6F87]">Student Interview Date &amp; Slot</dt>
                         <dd className="font-semibold text-[#071B3A]">
-                          {form.preferredVisitDate || 'To be arranged'}
+                          {form.preferredVisitDate || 'To be arranged'} ·{' '}
+                          {form.preferredInterviewSlot}
+                        </dd>
+                      </div>
+                      <div className="sm:col-span-2">
+                        <dt className="text-xs text-[#5C6F87]">Interview Format</dt>
+                        <dd className="font-semibold text-[#071B3A]">
+                          {form.interviewMode}
+                          {form.interviewNotes ? ` — ${form.interviewNotes}` : ''}
                         </dd>
                       </div>
                     </dl>

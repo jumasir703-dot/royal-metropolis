@@ -21,6 +21,7 @@ export interface TransportTier {
 
 export const FEE_STRUCTURE_2027 = {
   pdfPath: '/api/fee-structure-pdf',
+  pdfStaticPath: '/assets/aistudio/RMA_Fee_Structures_2027_final_2_2922a24c.pdf',
   academicYear: '2027 Academic Year',
   postalAddress: 'P.O. Box 234-40500, Nyamira',
   dayScholars: {

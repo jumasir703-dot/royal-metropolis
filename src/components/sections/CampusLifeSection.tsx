@@ -36,7 +36,7 @@ const GALLERY_ITEMS: Array<{
   },
   {
     key: 'clubs',
-    tag: 'Tech & Clubs',
+    tag: 'Junior School & Mentorship',
     slot: SCHOOL_CONFIG.images.clubs,
     spanClass: 'md:col-span-6 lg:col-span-3 aspect-[4/3] lg:aspect-auto lg:h-full',
   },
@@ -45,6 +45,18 @@ const GALLERY_ITEMS: Array<{
     tag: 'Staff & Community',
     slot: SCHOOL_CONFIG.images.music,
     spanClass: 'md:col-span-6 lg:col-span-3 aspect-[4/3] lg:aspect-auto lg:h-full',
+  },
+  {
+    key: 'graduationWalk',
+    tag: 'Graduation Procession',
+    slot: SCHOOL_CONFIG.images.graduationWalk,
+    spanClass: 'md:col-span-6 lg:col-span-6 aspect-[16/10]',
+  },
+  {
+    key: 'graduationCeremony',
+    tag: 'Graduation Ceremony',
+    slot: SCHOOL_CONFIG.images.graduationCeremony,
+    spanClass: 'md:col-span-6 lg:col-span-6 aspect-[16/10]',
   },
 ];
 

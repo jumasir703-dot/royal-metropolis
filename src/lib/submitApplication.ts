@@ -29,12 +29,15 @@ export interface ApplicationPayload {
   secondGuardianRelationship: string;
   secondGuardianPhone: string;
 
-  // Step 3: Preferences
+  // Step 3: Enrolment & Student Interview
   enrolmentType: 'Day' | 'Boarding';
   transportNeeded: 'Yes' | 'No';
   preferredIntakeTerm: string;
   referralSource: string;
   preferredVisitDate: string;
+  preferredInterviewSlot: string;
+  interviewMode: string;
+  interviewNotes: string;
 
   // Step 4: Documents (metadata stored for draft/review; File objects handled on upload)
   documents: {
