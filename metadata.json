@@ -1,0 +1,6 @@
+{
+  "name": "Royal Metropolis School",
+  "description": "Royal Metropolis School is a day and boarding school in Konate, Kenya offering Competency-Based Curriculum education rooted in Quality and Standards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
