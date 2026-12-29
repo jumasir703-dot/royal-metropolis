@@ -33,6 +33,8 @@ import { inputBaseClass } from '@/src/components/ui/FormField';
 
 type PanelTab = 'events' | 'dates' | 'photos';
 
+const dashboardInputClass = `${inputBaseClass.replace('rounded-xl', 'rounded-2xl')} border-[#D8DDE3] bg-[#F8F9FB] focus:border-[#6B1D2F] focus:bg-white focus:ring-[#6B1D2F]/20`;
+
 const PRESET_IMAGES = [
   {
     label: 'Campus Courtyard & Learners',
@@ -345,64 +347,66 @@ export default function AdminPortalPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#ECEEF0] text-[#1E2228] flex flex-col">
-      {/* Top Portal Header */}
-      <header className="bg-white border-b border-[#CFD3D8] sticky top-0 z-30">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-3 min-w-0">
-            <img
-              src={SCHOOL_CONFIG.images.crest.src}
-              alt={SCHOOL_CONFIG.images.crest.alt}
-              referrerPolicy="no-referrer"
-              className="w-10 h-10 rounded-lg bg-white p-0.5 border border-[#CFD3D8] object-contain shadow-sm shrink-0"
-            />
-            <div className="min-w-0">
-              <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#8C253D] truncate">
-                {SCHOOL_CONFIG.identity.name} · Separate Portal
-              </p>
-              <h1 className="font-display text-base sm:text-lg font-bold text-[#23272E] truncate">
-                Admin & Developer Portal
-              </h1>
+    <div className="min-h-screen bg-[linear-gradient(145deg,#3A101C_0%,#6B1D2F_52%,#23272E_100%)] text-[#1E2228] flex flex-col">
+      {/* Floating Rounded Portal Header */}
+      <div className="sticky top-0 z-30 px-4 sm:px-6 lg:px-8 pt-4">
+        <header className="max-w-6xl mx-auto rounded-3xl bg-white/95 backdrop-blur-md border border-white/60 shadow-[0_14px_38px_-14px_rgba(20,8,12,0.45)]">
+          <div className="px-4 sm:px-6 h-16 sm:h-[72px] flex items-center justify-between gap-4">
+            <div className="flex items-center gap-3 min-w-0">
+              <img
+                src={SCHOOL_CONFIG.images.crest.src}
+                alt={SCHOOL_CONFIG.images.crest.alt}
+                referrerPolicy="no-referrer"
+                className="w-11 h-11 rounded-full bg-white p-0.5 border border-[#E2D6D9] object-contain shadow-sm shrink-0"
+              />
+              <div className="min-w-0">
+                <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#6B1D2F] truncate">
+                  {SCHOOL_CONFIG.identity.name} · Separate Portal
+                </p>
+                <h1 className="font-display text-base sm:text-lg font-bold text-[#23272E] truncate">
+                  Admin & Developer Portal
+                </h1>
+              </div>
+            </div>
+
+            <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
+              <a
+                href="/"
+                className="inline-flex items-center gap-1.5 px-4 min-h-[40px] rounded-full border border-[#D8DDE3] bg-[#F8F5F6] text-xs font-semibold text-[#6B1D2F] hover:bg-[#EFE6E9] transition-colors"
+              >
+                <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>Public Site</span>
+              </a>
+
+              {authToken && (
+                <>
+                  <button
+                    type="button"
+                    onClick={handleResetAll}
+                    className="inline-flex items-center gap-1.5 px-4 min-h-[40px] rounded-full border border-[#D8DDE3] bg-[#F8F9FB] text-xs font-semibold text-[#3A3F47] hover:text-[#23272E] hover:bg-[#ECEEF0] transition-colors cursor-pointer"
+                  >
+                    <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span className="hidden sm:inline">Reset Defaults</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleLogout}
+                    className="inline-flex items-center gap-1.5 px-4 min-h-[40px] rounded-full border border-[#F0CACA] bg-[#FFF5F5] text-xs font-semibold text-[#B71C1C] hover:bg-[#FDECEC] transition-colors cursor-pointer"
+                  >
+                    <LogOut className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>Sign Out</span>
+                  </button>
+                </>
+              )}
             </div>
           </div>
+        </header>
+      </div>
 
-          <div className="flex items-center gap-2.5 shrink-0">
-            <a
-              href="/"
-              className="inline-flex items-center gap-1.5 px-3.5 min-h-[40px] rounded-full border border-[#CFD3D8] text-xs font-semibold text-[#6B1D2F] hover:bg-[#E4E7EB] transition-colors"
-            >
-              <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>Public Site</span>
-            </a>
-
-            {authToken && (
-              <>
-                <button
-                  type="button"
-                  onClick={handleResetAll}
-                  className="inline-flex items-center gap-1.5 px-3.5 min-h-[40px] rounded-full border border-[#CFD3D8] text-xs font-semibold text-[#464C55] hover:text-[#23272E] hover:bg-[#E4E7EB] cursor-pointer"
-                >
-                  <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span className="hidden sm:inline">Reset Defaults</span>
-                </button>
-                <button
-                  type="button"
-                  onClick={handleLogout}
-                  className="inline-flex items-center gap-1.5 px-3.5 min-h-[40px] rounded-full border border-[#CFD3D8] text-xs font-semibold text-[#B71C1C] hover:bg-[#FFF5F5] cursor-pointer"
-                >
-                  <LogOut className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>Sign Out</span>
-                </button>
-              </>
-            )}
-          </div>
-        </div>
-      </header>
-
-      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
         {!authToken ? (
-          <div className="max-w-md mx-auto rounded-2xl bg-white border border-[#CFD3D8] p-6 sm:p-8 shadow-[0_12px_36px_-14px_rgba(35,39,46,0.12)]">
-            <div className="w-12 h-12 rounded-xl rm-gradient text-white flex items-center justify-center mb-5">
+          <div className="max-w-md mx-auto rounded-[2rem] bg-white border border-white/60 p-7 sm:p-9 shadow-[0_24px_60px_-18px_rgba(15,6,9,0.5)]">
+            <div className="w-12 h-12 rounded-full bg-[#1F5E46] text-white flex items-center justify-center mb-5 shadow-md">
               {needsSetup ? (
                 <KeyRound className="w-6 h-6" aria-hidden="true" />
               ) : (
@@ -416,10 +420,10 @@ export default function AdminPortalPage() {
                 : 'Authorized Staff Sign-In'}
             </h2>
 
-            <div className="mt-4 rounded-xl bg-[#ECEEF0] border border-[#CFD3D8] p-4 text-xs sm:text-sm leading-relaxed text-[#3A3F47]">
+            <div className="mt-4 rounded-2xl bg-[#F8F3F5] border border-[#E6D5DA] p-4 text-xs sm:text-sm leading-relaxed text-[#3A3F47]">
               <p className="font-bold text-[#23272E] flex items-center gap-1.5 mb-1">
                 <ShieldCheck
-                  className="w-4 h-4 text-[#8C253D]"
+                  className="w-4 h-4 text-[#6B1D2F]"
                   aria-hidden="true"
                 />
                 <span>Authorized Access Directive</span>
@@ -450,7 +454,7 @@ export default function AdminPortalPage() {
                   value={loginEmail}
                   onChange={(e) => setLoginEmail(e.target.value)}
                   placeholder={SCHOOL_CONFIG.contact.email}
-                  className={inputBaseClass}
+                  className={dashboardInputClass}
                 />
               </div>
 
@@ -469,7 +473,7 @@ export default function AdminPortalPage() {
                   value={loginPasscode}
                   onChange={(e) => setLoginPasscode(e.target.value)}
                   placeholder="Enter passcode"
-                  className={inputBaseClass}
+                  className={dashboardInputClass}
                 />
               </div>
 
@@ -489,7 +493,7 @@ export default function AdminPortalPage() {
                     value={confirmPasscode}
                     onChange={(e) => setConfirmPasscode(e.target.value)}
                     placeholder="Re-enter passcode"
-                    className={inputBaseClass}
+                    className={dashboardInputClass}
                   />
                 </div>
               )}
@@ -517,14 +521,14 @@ export default function AdminPortalPage() {
         ) : (
           <div className="space-y-6">
             {authUser && (
-              <div className="rounded-xl bg-[#E5E8EC] border border-[#CFD3D8] px-5 py-3 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-[#23272E]">
+              <div className="rounded-3xl bg-white/12 backdrop-blur-md border border-white/20 px-5 py-3.5 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-white shadow-sm">
                 <span>
-                  Signed in as <strong>{authUser.role}</strong> ·{' '}
-                  <span className="text-[#6B1D2F] font-semibold">
+                  Signed in as <strong className="text-[#F2D3A0]">{authUser.role}</strong> ·{' '}
+                  <span className="font-semibold text-white">
                     {authUser.email}
                   </span>
                 </span>
-                <span className="text-xs text-[#525861]">
+                <span className="text-xs text-white/80">
                   Changes publish immediately to the public website.
                 </span>
               </div>
@@ -564,8 +568,8 @@ export default function AdminPortalPage() {
                     className={[
                       'inline-flex items-center gap-2 min-h-[44px] px-5 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer',
                       active
-                        ? 'rm-gradient text-white shadow-sm'
-                        : 'bg-white border border-[#CFD3D8] text-[#3A3F47] hover:text-[#23272E]',
+                        ? 'bg-[#1F5E46] text-white border border-white/30 shadow-[0_10px_24px_-8px_rgba(0,0,0,0.45)]'
+                        : 'bg-white/15 backdrop-blur-sm border border-white/25 text-white hover:bg-white/25',
                     ].join(' ')}
                   >
                     <Icon className="w-4 h-4" aria-hidden="true" />
@@ -578,7 +582,7 @@ export default function AdminPortalPage() {
             {statusMessage && (
               <div
                 role="status"
-                className="rounded-xl bg-[#EAF3EF] border border-[#1F5E46]/40 px-4 py-3 text-sm font-semibold text-[#23272E]"
+                className="rounded-2xl bg-[#EAF3EF] border border-[#1F5E46]/40 px-5 py-3 text-sm font-semibold text-[#174835] shadow-sm"
               >
                 {statusMessage}
               </div>
@@ -587,7 +591,7 @@ export default function AdminPortalPage() {
             {errorBanner && (
               <div
                 role="alert"
-                className="rounded-xl bg-[#FFF5F5] border border-[#E6C5C5] px-4 py-3 text-sm font-semibold text-[#B71C1C]"
+                className="rounded-2xl bg-[#FFF5F5] border border-[#E6C5C5] px-5 py-3 text-sm font-semibold text-[#B71C1C] shadow-sm"
               >
                 {errorBanner}
               </div>
@@ -595,10 +599,10 @@ export default function AdminPortalPage() {
 
             {/* TAB 1: SCHOOL EVENTS */}
             {activeTab === 'events' && (
-              <div className="grid lg:grid-cols-12 gap-8 items-start">
+              <div className="grid lg:grid-cols-12 gap-7 items-start">
                 <form
                   onSubmit={handleSaveEvent}
-                  className="lg:col-span-5 rounded-xl bg-white border border-[#CFD3D8] p-6 space-y-4"
+                  className="lg:col-span-5 rounded-3xl bg-white border border-white/60 p-6 sm:p-7 space-y-4 shadow-[0_18px_45px_-16px_rgba(15,6,9,0.42)]"
                 >
                   <div className="flex items-center justify-between">
                     <h2 className="font-display text-lg font-bold text-[#23272E] flex items-center gap-2">
@@ -636,7 +640,7 @@ export default function AdminPortalPage() {
                       value={eventTitle}
                       onChange={(e) => setEventTitle(e.target.value)}
                       placeholder="e.g. Science & Innovation Day"
-                      className={inputBaseClass}
+                      className={dashboardInputClass}
                     />
                   </div>
 
@@ -654,7 +658,7 @@ export default function AdminPortalPage() {
                         value={eventDate}
                         onChange={(e) => setEventDate(e.target.value)}
                         placeholder="e.g. 22 March 2027"
-                        className={inputBaseClass}
+                        className={dashboardInputClass}
                       />
                     </div>
 
@@ -671,7 +675,7 @@ export default function AdminPortalPage() {
                         value={eventCategory}
                         onChange={(e) => setEventCategory(e.target.value)}
                         placeholder="e.g. Term Calendar, Sports, Academic"
-                        className={inputBaseClass}
+                        className={dashboardInputClass}
                       />
                     </div>
                   </div>
@@ -695,7 +699,7 @@ export default function AdminPortalPage() {
                           setEventImageSrc(e.target.value);
                         }
                       }}
-                      className={inputBaseClass}
+                      className={dashboardInputClass}
                     >
                       {PRESET_IMAGES.map((preset) => (
                         <option key={preset.src} value={preset.src}>
@@ -721,12 +725,12 @@ export default function AdminPortalPage() {
                       value={eventSummary}
                       onChange={(e) => setEventSummary(e.target.value)}
                       placeholder="Brief summary for parents..."
-                      className={inputBaseClass}
+                      className={dashboardInputClass}
                     />
                   </div>
 
                   <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
-                    <label className="inline-flex items-center gap-2 min-h-[40px] px-4 rounded-full border border-[#CFD3D8] bg-[#ECEEF0] text-xs font-semibold text-[#6B1D2F] hover:border-[#8C253D] cursor-pointer">
+                    <label className="inline-flex items-center gap-2 min-h-[40px] px-4 rounded-full border border-[#D8DDE3] bg-[#F8F3F5] text-xs font-semibold text-[#6B1D2F] hover:border-[#6B1D2F] hover:bg-[#EFE6E9] transition-colors cursor-pointer">
                       <ImagePlus className="w-4 h-4" aria-hidden="true" />
                       <span>Upload Photo</span>
                       <input
@@ -743,22 +747,22 @@ export default function AdminPortalPage() {
                   </div>
                 </form>
 
-                <div className="lg:col-span-7 space-y-3">
-                  <h2 className="font-display text-sm font-bold uppercase tracking-wider text-[#525861]">
+                <div className="lg:col-span-7 space-y-3.5">
+                  <h2 className="font-display text-sm font-bold uppercase tracking-wider text-[#F2D3A0] px-1">
                     Published Events
                   </h2>
                   {mediaState.events.map((ev) => (
                     <div
                       key={ev.id}
-                      className="rounded-xl bg-white border border-[#CFD3D8] p-4 flex items-start gap-4"
+                      className="rounded-3xl bg-white border border-white/60 p-4 flex items-start gap-4 shadow-[0_14px_34px_-14px_rgba(15,6,9,0.38)]"
                     >
                       <img
                         src={ev.imageSrc}
                         alt={ev.imageAlt}
-                        className="w-24 h-20 rounded-lg object-cover shrink-0 border border-[#CFD3D8]"
+                        className="w-24 h-20 rounded-2xl object-cover shrink-0 border border-[#E6D5DA]"
                       />
                       <div className="flex-1 min-w-0">
-                        <p className="text-xs font-semibold text-[#8C253D]">
+                        <p className="text-xs font-semibold text-[#6B1D2F]">
                           {ev.category} · {ev.date}
                         </p>
                         <h3 className="font-display font-bold text-[#23272E] text-base">
@@ -773,7 +777,7 @@ export default function AdminPortalPage() {
                           type="button"
                           onClick={() => handleStartEditEvent(ev)}
                           aria-label={`Edit ${ev.title}`}
-                          className="w-9 h-9 rounded-lg flex items-center justify-center text-[#6B1D2F] hover:bg-[#E4E7EB] cursor-pointer"
+                          className="w-9 h-9 rounded-full flex items-center justify-center text-[#6B1D2F] hover:bg-[#F3E9EC] transition-colors cursor-pointer"
                         >
                           <Edit3 className="w-4 h-4" />
                         </button>
@@ -781,7 +785,7 @@ export default function AdminPortalPage() {
                           type="button"
                           onClick={() => handleDeleteEvent(ev.id)}
                           aria-label={`Delete ${ev.title}`}
-                          className="w-9 h-9 rounded-lg flex items-center justify-center text-[#B71C1C] hover:bg-[#FFF5F5] cursor-pointer"
+                          className="w-9 h-9 rounded-full flex items-center justify-center text-[#B71C1C] hover:bg-[#FFF5F5] transition-colors cursor-pointer"
                         >
                           <Trash2 className="w-4 h-4" />
                         </button>
@@ -794,15 +798,15 @@ export default function AdminPortalPage() {
 
             {/* TAB 2: KEY DATES */}
             {activeTab === 'dates' && (
-              <div className="grid lg:grid-cols-12 gap-8 items-start">
-                <div className="lg:col-span-7 rounded-xl bg-white border border-[#CFD3D8] p-6 space-y-4">
-                  <div className="flex items-center justify-between">
+              <div className="grid lg:grid-cols-12 gap-7 items-start">
+                <div className="lg:col-span-7 rounded-3xl bg-white border border-white/60 p-6 sm:p-7 space-y-4 shadow-[0_18px_45px_-16px_rgba(15,6,9,0.42)]">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
                     <h2 className="font-display text-lg font-bold text-[#23272E]">
                       Edit Key School Dates
                     </h2>
                     <Button
                       type="button"
-                      variant="gradient"
+                      variant="primary-green"
                       size="sm"
                       onClick={handleSaveKeyDates}
                     >
@@ -822,7 +826,7 @@ export default function AdminPortalPage() {
                           onChange={(e) =>
                             handleUpdateKeyDate(kd.id, 'label', e.target.value)
                           }
-                          className={`${inputBaseClass} sm:col-span-6`}
+                          className={`${dashboardInputClass} sm:col-span-6`}
                         />
                         <input
                           type="text"
@@ -831,13 +835,13 @@ export default function AdminPortalPage() {
                           onChange={(e) =>
                             handleUpdateKeyDate(kd.id, 'date', e.target.value)
                           }
-                          className={`${inputBaseClass} sm:col-span-5`}
+                          className={`${dashboardInputClass} sm:col-span-5`}
                         />
                         <button
                           type="button"
                           onClick={() => handleDeleteKeyDate(kd.id)}
                           aria-label={`Remove ${kd.label}`}
-                          className="sm:col-span-1 w-10 h-10 rounded-lg flex items-center justify-center text-[#B71C1C] hover:bg-[#FFF5F5] cursor-pointer"
+                          className="sm:col-span-1 w-10 h-10 rounded-full flex items-center justify-center text-[#B71C1C] hover:bg-[#FFF5F5] transition-colors cursor-pointer"
                         >
                           <Trash2 className="w-4 h-4" />
                         </button>
@@ -848,7 +852,7 @@ export default function AdminPortalPage() {
 
                 <form
                   onSubmit={handleAddKeyDate}
-                  className="lg:col-span-5 rounded-xl bg-white border border-[#CFD3D8] p-6 space-y-4"
+                  className="lg:col-span-5 rounded-3xl bg-white border border-white/60 p-6 sm:p-7 space-y-4 shadow-[0_18px_45px_-16px_rgba(15,6,9,0.42)]"
                 >
                   <h2 className="font-display text-lg font-bold text-[#23272E]">
                     Add Another Key Date
@@ -858,14 +862,14 @@ export default function AdminPortalPage() {
                     value={newDateLabel}
                     onChange={(e) => setNewDateLabel(e.target.value)}
                     placeholder="e.g. Mid-Term Closing"
-                    className={inputBaseClass}
+                    className={dashboardInputClass}
                   />
                   <input
                     type="text"
                     value={newDateValue}
                     onChange={(e) => setNewDateValue(e.target.value)}
                     placeholder="e.g. 26 February 2027"
-                    className={inputBaseClass}
+                    className={dashboardInputClass}
                   />
                   <Button type="submit" variant="primary-green" size="sm">
                     Add Key Date
@@ -876,10 +880,10 @@ export default function AdminPortalPage() {
 
             {/* TAB 3: CAMPUS PHOTOS */}
             {activeTab === 'photos' && (
-              <div className="space-y-8">
+              <div className="space-y-7">
                 <form
                   onSubmit={handleAddPhoto}
-                  className="rounded-xl bg-white border border-[#CFD3D8] p-6 space-y-4"
+                  className="rounded-3xl bg-white border border-white/60 p-6 sm:p-7 space-y-4 shadow-[0_18px_45px_-16px_rgba(15,6,9,0.42)]"
                 >
                   <h2 className="font-display text-lg font-bold text-[#23272E]">
                     Add Photo to Campus Gallery
@@ -899,7 +903,7 @@ export default function AdminPortalPage() {
                         value={photoCaption}
                         onChange={(e) => setPhotoCaption(e.target.value)}
                         placeholder="e.g. Sports Day Finals"
-                        className={inputBaseClass}
+                        className={dashboardInputClass}
                       />
                     </div>
 
@@ -911,7 +915,7 @@ export default function AdminPortalPage() {
                         Upload Image File or Paste URL
                       </label>
                       <div className="flex items-center gap-2">
-                        <label className="inline-flex items-center gap-1.5 min-h-[44px] px-4 rounded-xl border border-[#6B1D2F]/25 bg-[#ECEEF0] text-xs font-semibold text-[#6B1D2F] hover:bg-[#E0E4E8] cursor-pointer shrink-0">
+                        <label className="inline-flex items-center gap-1.5 min-h-[44px] px-4 rounded-full border border-[#6B1D2F]/25 bg-[#F8F3F5] text-xs font-semibold text-[#6B1D2F] hover:bg-[#EFE6E9] transition-colors cursor-pointer shrink-0">
                           <ImagePlus className="w-4 h-4" aria-hidden="true" />
                           <span>Choose Photo</span>
                           <input
@@ -931,7 +935,7 @@ export default function AdminPortalPage() {
                           }
                           onChange={(e) => setPhotoSrc(e.target.value)}
                           placeholder="or paste image URL"
-                          className={inputBaseClass}
+                          className={dashboardInputClass}
                         />
                       </div>
                     </div>
@@ -952,14 +956,14 @@ export default function AdminPortalPage() {
                   {mediaState.gallery.map((slot, index) => (
                     <div
                       key={`${slot.src.slice(0, 30)}-${index}`}
-                      className="rounded-xl overflow-hidden border border-[#CFD3D8] bg-white"
+                      className="rounded-3xl overflow-hidden border border-white/60 bg-white shadow-[0_14px_34px_-14px_rgba(15,6,9,0.38)]"
                     >
                       <img
                         src={slot.src}
                         alt={slot.alt}
                         className="aspect-[16/10] w-full object-cover"
                       />
-                      <div className="p-2.5 flex items-center justify-between gap-2">
+                      <div className="px-3.5 py-2.5 flex items-center justify-between gap-2">
                         <span className="text-xs font-medium text-[#23272E] truncate">
                           {slot.caption || 'Campus Photo'}
                         </span>
@@ -967,7 +971,7 @@ export default function AdminPortalPage() {
                           type="button"
                           onClick={() => handleDeletePhoto(index)}
                           aria-label={`Remove ${slot.caption || 'photo'}`}
-                          className="w-7 h-7 rounded-md flex items-center justify-center text-[#B71C1C] hover:bg-[#FFF5F5] shrink-0 cursor-pointer"
+                          className="w-8 h-8 rounded-full flex items-center justify-center text-[#B71C1C] hover:bg-[#FFF5F5] transition-colors shrink-0 cursor-pointer"
                         >
                           <Trash2 className="w-3.5 h-3.5" />
                         </button>

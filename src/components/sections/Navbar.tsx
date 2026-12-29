@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Lock, Menu, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { SCHOOL_CONFIG } from '@/src/config/schoolConfig';
 import { Button } from '@/src/components/ui/Button';
@@ -59,98 +59,93 @@ export const Navbar: React.FC = () => {
 
   return (
     <>
-      <header
-        className={[
-          'fixed top-0 inset-x-0 z-40 transition-all duration-300',
-          scrolled
-            ? 'bg-white/95 backdrop-blur-md shadow-[0_6px_28px_-12px_rgba(35,39,46,0.16)] border-b border-[#CFD3D8]'
-            : 'bg-transparent',
-        ].join(' ')}
-      >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 lg:h-[72px] flex items-center justify-between gap-4">
-          {/* Zone 1: Brand logo + wordmark */}
-          <a
-            href="#top"
-            className="flex items-center gap-2.5 whitespace-nowrap shrink-0 group"
-          >
-            <img
-              src={SCHOOL_CONFIG.images.crest.src}
-              alt={SCHOOL_CONFIG.images.crest.alt}
-              referrerPolicy="no-referrer"
-              className={[
-                'w-10 h-10 rounded-lg bg-white p-0.5 object-contain shadow-sm shrink-0 transition-colors',
-                scrolled ? 'border border-[#CFD3D8]' : '',
-              ].join(' ')}
-            />
-            <span
-              className={[
-                'font-display font-bold text-base sm:text-lg tracking-tight transition-colors',
-                scrolled ? 'text-[#23272E]' : 'text-white',
-              ].join(' ')}
+      <div className="fixed top-0 inset-x-0 z-40 px-3 sm:px-5 lg:px-6 pt-3 pointer-events-none">
+        <header
+          className={[
+            'pointer-events-auto max-w-7xl mx-auto rounded-full transition-all duration-300 border backdrop-blur-md',
+            scrolled
+              ? 'bg-[#4E1423]/95 border-[#F2D3A0]/30 shadow-[0_16px_38px_-12px_rgba(20,8,12,0.52)]'
+              : 'bg-[linear-gradient(135deg,rgba(58,16,28,0.94)_0%,rgba(107,29,47,0.94)_58%,rgba(35,39,46,0.94)_100%)] border-white/25 shadow-[0_12px_32px_-12px_rgba(20,8,12,0.4)]',
+          ].join(' ')}
+        >
+          <div className="pl-2.5 pr-2 sm:pl-3 sm:pr-3 h-14 sm:h-16 flex items-center justify-between gap-3 xl:gap-4">
+            {/* Zone 1: Brand round logo + wordmark */}
+            <a
+              href="#top"
+              className="flex items-center gap-2.5 whitespace-nowrap shrink-0 group"
             >
-              {SCHOOL_CONFIG.identity.name}
-            </span>
-          </a>
+              <img
+                src={SCHOOL_CONFIG.images.crest.src}
+                alt={SCHOOL_CONFIG.images.crest.alt}
+                referrerPolicy="no-referrer"
+                className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white p-0.5 object-contain shadow-sm shrink-0 border border-white/70"
+              />
+              <span className="font-display font-bold text-sm sm:text-base lg:text-[15px] xl:text-lg tracking-tight text-white">
+                {SCHOOL_CONFIG.identity.name}
+              </span>
+            </a>
 
-          {/* Zone 2: Desktop Navigation */}
-          <nav
-            aria-label="Primary navigation"
-            className="hidden lg:flex items-center gap-4 xl:gap-6 text-sm font-medium"
-          >
-            {NAV_LINKS.map((link) => {
-              const isActive = activeId === link.id;
-              return (
-                <a
-                  key={link.id}
-                  href={link.href}
-                  data-active={isActive}
-                  className={[
-                    'rm-link-underline whitespace-nowrap shrink-0 py-1 transition-colors',
-                    scrolled
-                      ? isActive
-                        ? 'text-[#6B1D2F] font-semibold'
-                        : 'text-[#3A3F47] hover:text-[#6B1D2F]'
-                      : isActive
-                      ? 'text-white font-semibold'
-                      : 'text-white/90 hover:text-white',
-                  ].join(' ')}
-                >
-                  {link.label}
-                </a>
-              );
-            })}
-          </nav>
-
-          {/* Zone 3: Primary CTA + Mobile Hamburger */}
-          <div className="flex items-center gap-2.5 shrink-0">
-            <Button
-              href="#apply"
-              variant="gradient"
-              size="sm"
-              className="hidden sm:inline-flex"
+            {/* Zone 2: Desktop Navigation */}
+            <nav
+              aria-label="Primary navigation"
+              className="hidden lg:flex items-center gap-3 xl:gap-5 text-[13px] xl:text-sm font-medium"
             >
-              Apply Now
-            </Button>
+              {NAV_LINKS.map((link) => {
+                const isActive = activeId === link.id;
+                return (
+                  <a
+                    key={link.id}
+                    href={link.href}
+                    data-active={isActive}
+                    className={[
+                      'rm-link-underline whitespace-nowrap shrink-0 py-1 transition-colors',
+                      isActive
+                        ? 'text-[#F2D3A0] font-semibold'
+                        : 'text-white/90 hover:text-[#F2D3A0]',
+                    ].join(' ')}
+                  >
+                    {link.label}
+                  </a>
+                );
+              })}
+            </nav>
 
-            <button
-              type="button"
-              onClick={() => setMobileOpen(true)}
-              aria-label="Open navigation menu"
-              aria-expanded={mobileOpen}
-              className={[
-                'lg:hidden w-11 h-11 rounded-full flex items-center justify-center transition-colors cursor-pointer',
-                scrolled
-                  ? 'text-[#23272E] hover:bg-[#E4E7EB]'
-                  : 'text-white hover:bg-white/15',
-              ].join(' ')}
-            >
-              <Menu className="w-6 h-6" />
-            </button>
+            {/* Zone 3: Admin Login + Primary CTA + Mobile Hamburger */}
+            <div className="flex items-center gap-2 shrink-0">
+              <a
+                href="/admin"
+                aria-label="Admin Login"
+                className="hidden sm:inline-flex items-center gap-1.5 min-h-[40px] px-3.5 xl:px-4 rounded-full border border-white/30 bg-white/10 text-xs xl:text-sm font-semibold text-white hover:bg-white/20 hover:border-[#F2D3A0]/70 hover:text-[#F2D3A0] transition-colors whitespace-nowrap shrink-0"
+              >
+                <Lock className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <span className="hidden xl:inline">Admin Login</span>
+                <span className="xl:hidden">Admin</span>
+              </a>
+
+              <Button
+                href="#apply"
+                variant="primary-green"
+                size="sm"
+                className="hidden sm:inline-flex"
+              >
+                Apply Now
+              </Button>
+
+              <button
+                type="button"
+                onClick={() => setMobileOpen(true)}
+                aria-label="Open navigation menu"
+                aria-expanded={mobileOpen}
+                className="lg:hidden w-10 h-10 rounded-full flex items-center justify-center text-white hover:bg-white/15 transition-colors cursor-pointer"
+              >
+                <Menu className="w-5 h-5" />
+              </button>
+            </div>
           </div>
-        </div>
-      </header>
+        </header>
+      </div>
 
-      {/* Full-screen deep-blue mobile menu */}
+      {/* Full-screen royal maroon mobile menu */}
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
@@ -158,7 +153,7 @@ export const Navbar: React.FC = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.22 }}
-            className="fixed inset-0 z-50 bg-[#23272E] text-white flex flex-col p-6 overflow-y-auto"
+            className="fixed inset-0 z-50 bg-[linear-gradient(155deg,#3A101C_0%,#6B1D2F_58%,#23272E_100%)] text-white flex flex-col p-6 overflow-y-auto"
             role="dialog"
             aria-modal="true"
             aria-label="Mobile navigation menu"
@@ -173,7 +168,7 @@ export const Navbar: React.FC = () => {
                   src={SCHOOL_CONFIG.images.crest.src}
                   alt={SCHOOL_CONFIG.images.crest.alt}
                   referrerPolicy="no-referrer"
-                  className="w-10 h-10 rounded-lg bg-white p-0.5 object-contain shadow-sm shrink-0"
+                  className="w-11 h-11 rounded-full bg-white p-0.5 object-contain shadow-sm shrink-0"
                 />
                 <span className="font-display font-bold text-lg text-white">
                   {SCHOOL_CONFIG.identity.name}
@@ -205,7 +200,7 @@ export const Navbar: React.FC = () => {
               ))}
             </nav>
 
-            <div className="mt-8 pt-4">
+            <div className="mt-8 pt-4 space-y-3">
               <Button
                 href="#apply"
                 variant="primary-green"
@@ -215,6 +210,14 @@ export const Navbar: React.FC = () => {
               >
                 Apply Now
               </Button>
+              <a
+                href="/admin"
+                onClick={() => setMobileOpen(false)}
+                className="w-full min-h-[48px] px-6 rounded-full border border-white/35 bg-white/10 text-white font-semibold text-base inline-flex items-center justify-center gap-2 hover:bg-white/20 hover:text-[#F2D3A0] transition-colors"
+              >
+                <Lock className="w-4 h-4" aria-hidden="true" />
+                <span>Admin Login</span>
+              </a>
               <p className="mt-4 text-center text-xs text-white/70">
                 {SCHOOL_CONFIG.identity.motto} · {SCHOOL_CONFIG.identity.location}
               </p>
