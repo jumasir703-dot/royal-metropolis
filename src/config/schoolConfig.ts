@@ -278,15 +278,15 @@ export const SCHOOL_CONFIG = {
       },
       {
         src: '',
-        alt: 'Grace Wanjiku, parent at Royal Metropolis Academy',
+        alt: 'Kemunto Moraa, parent at Royal Metropolis Academy',
       },
       {
         src: '',
-        alt: 'Samuel Ochieng, parent at Royal Metropolis Academy',
+        alt: 'Momanyi Ondieki, parent at Royal Metropolis Academy',
       },
       {
         src: '',
-        alt: 'Beatrice Chebet, parent at Royal Metropolis Academy',
+        alt: 'Kwamboka Nyaboke, parent at Royal Metropolis Academy',
       },
     ] as ImageSlot[],
     newsEvents: [
@@ -600,27 +600,27 @@ export const SCHOOL_CONFIG = {
         id: 't1',
         quote:
           'Since joining Royal Metropolis Academy, our daughter speaks with quiet confidence and looks forward to every school morning. The teachers know her strengths and keep us informed every week.',
-        name: 'Grace Wanjiku',
+        name: 'Kemunto Moraa',
         relation: 'Parent of Grade 5 Learner (Day Scholar)',
-        initials: 'GW',
+        initials: 'KM',
         isPlaceholder: false,
       },
       {
         id: 't2',
         quote:
           'The boarding environment gave our son structure without losing warmth. His study habits, neatness, and love for computing improved within a single term.',
-        name: 'Samuel Ochieng',
+        name: 'Momanyi Ondieki',
         relation: 'Parent of Grade 8 Learner (Boarder)',
-        initials: 'SO',
+        initials: 'MO',
         isPlaceholder: false,
       },
       {
         id: 't3',
         quote:
           'What sets Royal Metropolis Academy apart is accessibility. You can speak directly with the Directors whenever you visit, and standards are never compromised.',
-        name: 'Beatrice Chebet',
+        name: 'Kwamboka Nyaboke',
         relation: 'Parent of PP2 & Grade 3 Learners',
-        initials: 'BC',
+        initials: 'KN',
         isPlaceholder: false,
       },
     ],
