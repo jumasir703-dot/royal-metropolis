@@ -35,7 +35,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenTour }) =>
                 <SectionHeading
                   eyebrow="Communication & Location"
                   title="Visit Our Campus in Konate."
-                  subtitle="Speak directly with our Directors or School Manager to arrange a campus visit or ask about enrolment."
+                  subtitle="Speak directly with our Directors to arrange a campus visit or ask about enrolment."
                 />
 
                 <dl className="mt-8 space-y-5">
@@ -152,7 +152,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenTour }) =>
             <div className="lg:col-span-7 flex flex-col">
               <div className="flex-1 min-h-[340px] lg:min-h-[440px] rounded-xl overflow-hidden border border-[#DCE8E2] bg-white shadow-[0_10px_30px_-14px_rgba(7,27,58,0.12)]">
                 <iframe
-                  title="Map of Royal Metropolis School in Konate, Kenya"
+                  title="Map of Royal Metropolis Academy in Konate, Kenya"
                   src={SCHOOL_CONFIG.MAP_EMBED_URL}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
@@ -161,7 +161,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenTour }) =>
               </div>
               <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
                 <p className="text-xs text-[#475870]">
-                  Royal Metropolis School · Konate, Nyamira County, Kenya
+                  Royal Metropolis Academy · Konate, Nyamira County, Kenya
                 </p>
                 <a
                   href={SCHOOL_CONFIG.MAP_SHARE_URL}

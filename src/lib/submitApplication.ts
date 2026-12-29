@@ -138,7 +138,7 @@ export async function submitApplication(
   // -------------------------------------------------------------------------
 
   // -------------------------------------------------------------------------
-  // EXAMPLE 2: Send a WhatsApp / SMS notification to the Director / Manager
+  // EXAMPLE 2: Send a WhatsApp / SMS notification to the Director
   // via Africa's Talking, Twilio, or Meta WhatsApp Cloud API on your backend:
   //
   // await fetch('/api/notify-director', {

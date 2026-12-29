@@ -324,8 +324,9 @@ export const FeeStructureTabs: React.FC = () => {
                         colSpan={2}
                         className="py-6 px-4 text-center text-sm text-[#5C6F87]"
                       >
-                        No matching stop found for "{routeQuery}". Call Sir Benecha
-                        Moses (0724 609 788) to confirm nearest pick-up point.
+                        No matching stop found for "{routeQuery}". Call our
+                        Directors (0700 470 081 / 0727 548 301) to confirm
+                        nearest pick-up point.
                       </td>
                     </tr>
                   ) : (

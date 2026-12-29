@@ -173,7 +173,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
 
         {/* Bottom Copyright Bar */}
         <div className="mt-12 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/70">
-          <p>© 2026 Royal Metropolis School. All rights reserved.</p>
+          <p>© 2026 Royal Metropolis Academy. All rights reserved.</p>
           <div className="flex items-center gap-3">
             <button
               type="button"

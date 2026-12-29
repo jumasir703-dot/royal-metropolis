@@ -24,29 +24,18 @@ export const VirtualTourSection: React.FC<VirtualTourSectionProps> = ({
               slotName="Virtual Tour Poster"
               className="w-full h-full"
             />
-            <div
-              aria-hidden="true"
-              className="absolute inset-0 bg-gradient-to-t from-[#071B3A]/88 via-[#071B3A]/32 to-transparent"
-            />
 
-            {hasVideo ? (
+            {hasVideo && (
               <button
                 type="button"
                 onClick={onOpenTour}
                 aria-label="Play campus virtual tour video"
-                className="absolute inset-0 flex items-center justify-center group cursor-pointer"
+                className="absolute inset-0 flex items-center justify-center group cursor-pointer bg-[#071B3A]/20 hover:bg-[#071B3A]/30 transition-colors"
               >
                 <span className="w-20 h-20 rounded-full bg-[#6CCB3F] text-[#071B3A] flex items-center justify-center shadow-xl transition-transform duration-200 group-hover:scale-105">
                   <Play className="w-8 h-8 fill-current ml-1" />
                 </span>
               </button>
-            ) : (
-              <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between gap-4 text-white">
-                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider">
-                  <MapPin className="w-4 h-4 text-[#B8F79D]" aria-hidden="true" />
-                  <span>Royal Metropolis Campus · {SCHOOL_CONFIG.identity.location}</span>
-                </div>
-              </div>
             )}
           </div>
 
@@ -60,10 +49,14 @@ export const VirtualTourSection: React.FC<VirtualTourSectionProps> = ({
                 ? 'Walk Our Halls From Anywhere.'
                 : 'Book a Campus Tour.'}
             </h2>
+            <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-[#287D19]">
+              <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+              <span>{SCHOOL_CONFIG.identity.name} · {SCHOOL_CONFIG.identity.location}</span>
+            </p>
             <p className="mt-4 text-sm sm:text-base leading-[1.7] text-[#314158]">
               {hasVideo
                 ? 'Explore our classrooms, ICT centre, boarding residences, and courtyard life in Konate.'
-                : 'Nothing replaces seeing our classrooms, meeting our teachers, and experiencing the calm rhythm of Royal Metropolis in person.'}
+                : 'Nothing replaces seeing our classrooms, meeting our teachers, and experiencing the calm rhythm of Royal Metropolis Academy in person.'}
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">

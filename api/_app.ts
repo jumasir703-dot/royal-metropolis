@@ -74,7 +74,7 @@ export const DEFAULT_MEDIA_STATE: SchoolMediaState = {
       summary:
         'Boarding scholars report on Wednesday 6 January 2027, followed by Day Scholars on Thursday 7 January 2027.',
       imageSrc: '/assets/aistudio/enhanced_hero_students.jpg',
-      imageAlt: 'Royal Metropolis School learners welcoming families on campus',
+      imageAlt: 'Royal Metropolis Academy learners welcoming families on campus',
     },
     {
       id: 'n2',
@@ -92,9 +92,9 @@ export const DEFAULT_MEDIA_STATE: SchoolMediaState = {
       category: 'Transport',
       title: 'Expanded School Bus Routes for Term One',
       summary:
-        'Updated morning and evening pickup timetables are available through the School Manager’s office.',
+        'Updated morning and evening pickup timetables are available through the Admissions office.',
       imageSrc: '/assets/aistudio/enhanced_school_bus.jpg',
-      imageAlt: 'Royal Metropolis School bus serving Konate and surrounding routes',
+      imageAlt: 'Royal Metropolis Academy bus serving Konate and surrounding routes',
     },
   ],
   keyDates: [
@@ -114,7 +114,7 @@ export const DEFAULT_MEDIA_STATE: SchoolMediaState = {
     },
     {
       src: '/assets/aistudio/enhanced_school_bus.jpg',
-      alt: 'Royal Metropolis School yellow Isuzu school bus',
+      alt: 'Royal Metropolis Academy yellow Isuzu school bus',
       caption: 'Safe Daily School Transport',
     },
     {
@@ -139,7 +139,7 @@ export const DEFAULT_MEDIA_STATE: SchoolMediaState = {
     },
     {
       src: '/assets/aistudio/enhanced_faculty_team.jpg',
-      alt: 'Royal Metropolis School staff team in matching red shirts',
+      alt: 'Royal Metropolis Academy staff team in matching red shirts',
       caption: 'United Faculty Team',
     },
     {
@@ -275,7 +275,7 @@ function validateAndSanitizeMediaState(body: unknown): SchoolMediaState | null {
     if (!item || typeof item !== 'object') return null;
     const slot = item as Record<string, unknown>;
     if (!isSafeImageSrc(slot.src)) return null;
-    const alt = sanitizeText(slot.alt, 200) || 'Royal Metropolis School photo';
+    const alt = sanitizeText(slot.alt, 200) || 'Royal Metropolis Academy photo';
     const caption = sanitizeText(slot.caption, 120);
     gallery.push({
       src: slot.src.trim(),

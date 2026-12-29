@@ -310,7 +310,7 @@ export default function AdminPortalPage() {
     }
     const newSlot: ImageSlot = {
       src: photoSrc.trim(),
-      alt: photoCaption.trim() || 'Royal Metropolis School campus photo',
+      alt: photoCaption.trim() || 'Royal Metropolis Academy campus photo',
       caption: photoCaption.trim() || 'Campus Moment',
     };
     await persistRemote(

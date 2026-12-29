@@ -20,7 +20,7 @@ export const LeadershipSection: React.FC = () => {
           align="center"
         />
 
-        <div className="mt-12 grid md:grid-cols-3 gap-7">
+        <div className="mt-12 grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {SCHOOL_CONFIG.leadership.leaders.map((leader, idx) => (
             <motion.div
               key={leader.id}

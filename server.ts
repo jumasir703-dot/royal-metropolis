@@ -48,7 +48,7 @@ async function startServer() {
   const port = Number(process.env.PORT) || 3000;
   app.listen(port, '0.0.0.0', () => {
     console.log(
-      `Royal Metropolis School server listening on http://0.0.0.0:${port}`
+      `Royal Metropolis Academy server listening on http://0.0.0.0:${port}`
     );
   });
 }

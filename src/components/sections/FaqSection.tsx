@@ -123,7 +123,7 @@ export const FaqSection: React.FC = () => {
                 Still have a question?
               </h3>
               <p className="mt-1 text-sm sm:text-base text-[#3C4B62]">
-                Speak directly with our Directors or School Manager for personal guidance.
+                Speak directly with our Directors for personal guidance.
               </p>
             </div>
 

@@ -1,5 +1,3 @@
-import managerPortraitEnhanced from '@/src/assets/images/manager_portrait_enhanced_1796060870584.jpg';
-
 export type StageKey =
   | 'pre-primary'
   | 'lower-primary'
@@ -83,7 +81,7 @@ export const SCHOOL_CONFIG = {
   FEE_STRUCTURE_URL: '/assets/aistudio/RMA_Fee_Structures_2027_final_2_2922a24c.pdf',
 
   /**
-   * Google Maps Embed URL centered on Royal Metropolis School in Konate, Kenya,
+   * Google Maps Embed URL centered on Royal Metropolis Academy in Konate, Kenya,
    * paired with the direct Google Maps share pin link.
    */
   MAP_EMBED_URL:
@@ -91,7 +89,7 @@ export const SCHOOL_CONFIG = {
   MAP_SHARE_URL: 'https://share.google/GNJnVpSHF1jnsog3W',
 
   identity: {
-    name: 'Royal Metropolis School',
+    name: 'Royal Metropolis Academy',
     shortMonogram: 'RM',
     motto: 'Quality and Standards',
     mission: 'Accumulation of knowledge for future prosperity.',
@@ -107,7 +105,7 @@ export const SCHOOL_CONFIG = {
     primaryPhoneHref: 'tel:+254700470081',
     whatsappNumber: '254700470081',
     whatsappPrefill:
-      'Hello Royal Metropolis School, I would like to enquire about admission.',
+      'Hello Royal Metropolis Academy, I would like to enquire about admission.',
     officeHours: 'Monday – Friday: 7:30 am – 5:00 pm · Saturday: 8:30 am – 1:00 pm',
     officeHoursIsPlaceholder: false,
     socials: [
@@ -120,49 +118,44 @@ export const SCHOOL_CONFIG = {
   images: {
     hero: {
       src: '/assets/aistudio/enhanced_hero_students.jpg',
-      alt: 'Royal Metropolis School learners in uniform gathered along the multi-storey courtyard balconies',
+      alt: 'Royal Metropolis Academy learners in uniform gathered along the multi-storey courtyard balconies',
       objectPosition: '50% 35%',
     },
     about: {
       src: '/assets/aistudio/enhanced_campus_corridor.jpg',
-      alt: 'Royal Metropolis School ground-floor main office walkway and campus courtyard in Konate',
+      alt: 'Royal Metropolis Academy ground-floor main office walkway and campus courtyard in Konate',
       objectPosition: '50% 50%',
     },
     crest: {
       src: '/assets/aistudio/IMG-20261129-WA0038_423c9209.jpg',
-      alt: 'Official Royal Metropolis School crest bearing the motto Quality and Standards',
+      alt: 'Official Royal Metropolis Academy crest bearing the motto Quality and Standards',
       objectPosition: '50% 50%',
     },
     director1: {
       src: '/assets/aistudio/director_joshua_benecha.jpg',
-      alt: 'Dr. Joshua Benecha, Director at Royal Metropolis School, in academic regalia',
+      alt: 'Dr. Joshua Benecha, Director at Royal Metropolis Academy, in academic regalia',
       objectPosition: '50% 15%',
     },
     director2: {
       src: '/assets/aistudio/director_nekesa_carolyne.jpg',
-      alt: 'Dr. Nekesa Carolyne, Director at Royal Metropolis School, in academic regalia',
-      objectPosition: '50% 15%',
-    },
-    manager: {
-      src: managerPortraitEnhanced,
-      alt: 'Sir Benecha Moses, School Manager at Royal Metropolis School',
+      alt: 'Dr. Nekesa Carolyne, Director at Royal Metropolis Academy, in academic regalia',
       objectPosition: '50% 15%',
     },
     classroom: {
       src: '/assets/aistudio/enhanced_ict_students.jpg',
-      alt: 'Learners working at desktop stations inside the Royal Metropolis School ICT laboratory',
+      alt: 'Learners working at desktop stations inside the Royal Metropolis Academy ICT laboratory',
       objectPosition: '50% 45%',
       caption: 'Hands-on ICT & Digital Literacy',
     },
     sports: {
       src: '/assets/aistudio/enhanced_prefects_scouts.jpg',
-      alt: 'Royal Metropolis School student leaders and scouts standing together in campus courtyard',
+      alt: 'Royal Metropolis Academy student leaders and scouts standing together in campus courtyard',
       objectPosition: '50% 30%',
       caption: 'Scouting, Sports & Student Leadership',
     },
     music: {
       src: '/assets/aistudio/enhanced_faculty_team.jpg',
-      alt: 'Dedicated Royal Metropolis School teaching and support staff gathered in the courtyard',
+      alt: 'Dedicated Royal Metropolis Academy teaching and support staff gathered in the courtyard',
       objectPosition: '50% 35%',
       caption: 'Dedicated Educators & Mentors',
     },
@@ -174,13 +167,13 @@ export const SCHOOL_CONFIG = {
     },
     boarding: {
       src: '/assets/aistudio/enhanced_boarding_dorm.jpg',
-      alt: 'Clean and orderly Royal Metropolis School boarding dormitory with bunk beds and student trunks',
+      alt: 'Clean and orderly Royal Metropolis Academy boarding dormitory with bunk beds and student trunks',
       objectPosition: '50% 50%',
       caption: 'Structured & Comfortable Boarding',
     },
     excursion: {
       src: '/assets/aistudio/enhanced_bus_fleet.jpg',
-      alt: 'Fleet of four yellow Royal Metropolis School buses lined up for transport and field trips',
+      alt: 'Fleet of four yellow Royal Metropolis Academy buses lined up for transport and field trips',
       objectPosition: '50% 55%',
       caption: 'Dedicated Fleet for Transport & Excursions',
     },
@@ -192,13 +185,13 @@ export const SCHOOL_CONFIG = {
     },
     graduationCeremony: {
       src: '/assets/aistudio/WhatsApp_Image_2026-11-30_at_8.39.01_PM__2__4bbb255b.jpeg',
-      alt: 'Young graduates seated under white ceremony tents with teachers at Royal Metropolis School',
+      alt: 'Young graduates seated under white ceremony tents with teachers at Royal Metropolis Academy',
       objectPosition: '50% 45%',
       caption: 'Annual Graduation Ceremony Celebration',
     },
     virtualTourPoster: {
       src: '/assets/aistudio/enhanced_campus_block.jpg',
-      alt: 'Multi-storey classroom block and paved courtyard of Royal Metropolis School in Konate',
+      alt: 'Multi-storey classroom block and paved courtyard of Royal Metropolis Academy in Konate',
       objectPosition: '50% 50%',
     },
     gallery: [
@@ -214,7 +207,7 @@ export const SCHOOL_CONFIG = {
       },
       {
         src: '/assets/aistudio/enhanced_school_bus.jpg',
-        alt: 'Royal Metropolis School yellow Isuzu school bus',
+        alt: 'Royal Metropolis Academy yellow Isuzu school bus',
         caption: 'Safe Daily School Transport',
       },
       {
@@ -239,7 +232,7 @@ export const SCHOOL_CONFIG = {
       },
       {
         src: '/assets/aistudio/enhanced_faculty_team.jpg',
-        alt: 'Royal Metropolis School staff team in matching red shirts',
+        alt: 'Royal Metropolis Academy staff team in matching red shirts',
         caption: 'United Faculty Team',
       },
       {
@@ -275,31 +268,31 @@ export const SCHOOL_CONFIG = {
     testimonials: [
       {
         src: '/assets/aistudio/director_joshua_benecha.jpg',
-        alt: 'Dr. Joshua Benecha, Director of Royal Metropolis School',
+        alt: 'Dr. Joshua Benecha, Director of Royal Metropolis Academy',
         objectPosition: '50% 18%',
       },
       {
         src: '/assets/aistudio/director_nekesa_carolyne.jpg',
-        alt: 'Dr. Nekesa Carolyne, Director of Royal Metropolis School',
+        alt: 'Dr. Nekesa Carolyne, Director of Royal Metropolis Academy',
         objectPosition: '50% 18%',
       },
       {
         src: '',
-        alt: 'Grace Wanjiku, parent at Royal Metropolis School',
+        alt: 'Grace Wanjiku, parent at Royal Metropolis Academy',
       },
       {
         src: '',
-        alt: 'Samuel Ochieng, parent at Royal Metropolis School',
+        alt: 'Samuel Ochieng, parent at Royal Metropolis Academy',
       },
       {
         src: '',
-        alt: 'Beatrice Chebet, parent at Royal Metropolis School',
+        alt: 'Beatrice Chebet, parent at Royal Metropolis Academy',
       },
     ] as ImageSlot[],
     newsEvents: [
       {
         src: '/assets/aistudio/enhanced_hero_students.jpg',
-        alt: 'Royal Metropolis School learners welcoming families on campus',
+        alt: 'Royal Metropolis Academy learners welcoming families on campus',
       },
       {
         src: '/assets/aistudio/WhatsApp_Image_2026-11-30_at_8.38.59_PM_42780f40.jpeg',
@@ -307,13 +300,13 @@ export const SCHOOL_CONFIG = {
       },
       {
         src: '/assets/aistudio/enhanced_school_bus.jpg',
-        alt: 'Royal Metropolis School bus serving Konate and surrounding routes',
+        alt: 'Royal Metropolis Academy bus serving Konate and surrounding routes',
       },
     ] as ImageSlot[],
   },
 
   hero: {
-    eyebrow: 'Royal Metropolis School · Konate, Kenya',
+    eyebrow: 'Royal Metropolis Academy · Konate, Kenya',
     headline: 'Quality and Standards. Excellence, Inherited.',
     subtext:
       'Accumulating knowledge today for the prosperity of tomorrow. Day and boarding pathways across all levels.',
@@ -331,7 +324,7 @@ export const SCHOOL_CONFIG = {
     title: 'A Legacy of Excellence.',
     paragraphs: [
       {
-        text: 'Founded in Konate, Kenya, Royal Metropolis School was built on a quiet conviction: every child flourishes when high expectations are paired with attentive care. Across both our day and boarding programmes, learners grow within an orderly, welcoming campus designed for focused study and joyful discovery.',
+        text: 'Founded in Konate, Kenya, Royal Metropolis Academy was built on a quiet conviction: every child flourishes when high expectations are paired with attentive care. Across both our day and boarding programmes, learners grow within an orderly, welcoming campus designed for focused study and joyful discovery.',
         isPlaceholder: false,
       },
       {
@@ -363,7 +356,7 @@ export const SCHOOL_CONFIG = {
 
   leadership: {
     eyebrow: 'School Leadership',
-    title: 'Meet the People Behind Royal Metropolis School',
+    title: 'Meet the People Behind Royal Metropolis Academy',
     subtitle:
       'Accessible, hands-on leadership committed to academic discipline and the daily wellbeing of every learner.',
     leaders: [
@@ -380,7 +373,7 @@ export const SCHOOL_CONFIG = {
         contactIsPlaceholder: false,
         image: {
           src: '/assets/aistudio/director_joshua_benecha.jpg',
-          alt: 'Dr. Joshua Benecha, Director of Royal Metropolis School',
+          alt: 'Dr. Joshua Benecha, Director of Royal Metropolis Academy',
           objectPosition: '50% 15%',
         },
       },
@@ -397,33 +390,16 @@ export const SCHOOL_CONFIG = {
         contactIsPlaceholder: false,
         image: {
           src: '/assets/aistudio/director_nekesa_carolyne.jpg',
-          alt: 'Dr. Nekesa Carolyne, Director of Royal Metropolis School',
-          objectPosition: '50% 15%',
-        },
-      },
-      {
-        id: 'manager-moses',
-        name: 'Sir Benecha Moses',
-        role: 'School Manager',
-        phoneDisplay: '0724 609 788',
-        phoneHref: 'tel:+254724609788',
-        whatsappNumber: '254724609788',
-        statement:
-          'From morning transport departures to boarding care, our operations run with quiet reliability for every child.',
-        statementIsPlaceholder: false,
-        contactIsPlaceholder: false,
-        image: {
-          src: managerPortraitEnhanced,
-          alt: 'Sir Benecha Moses, School Manager of Royal Metropolis School',
+          alt: 'Dr. Nekesa Carolyne, Director of Royal Metropolis Academy',
           objectPosition: '50% 15%',
         },
       },
     ] as LeaderEntry[],
     pullQuote: {
       quote:
-        'When a parent entrusts their child to Royal Metropolis School, we accept a sacred duty to guard their safety, sharpen their intellect, and shape their character.',
+        'When a parent entrusts their child to Royal Metropolis Academy, we accept a sacred duty to guard their safety, sharpen their intellect, and shape their character.',
       attribution: 'Dr. Joshua Benecha & Dr. Nekesa Carolyne',
-      role: 'Directors, Royal Metropolis School',
+      role: 'Directors, Royal Metropolis Academy',
       isPlaceholder: false,
     },
   },
@@ -432,7 +408,7 @@ export const SCHOOL_CONFIG = {
     eyebrow: 'Academic Pathways',
     title: 'An Education Without Ceilings.',
     intro:
-      'Royal Metropolis School delivers the Competency-Based Curriculum with structured depth—equipping learners with practical skills, ethical values, and real-world competence alongside strong academic foundations.',
+      'Royal Metropolis Academy delivers the Competency-Based Curriculum with structured depth—equipping learners with practical skills, ethical values, and real-world competence alongside strong academic foundations.',
     stages: [
       {
         key: 'pre-primary',
@@ -607,23 +583,23 @@ export const SCHOOL_CONFIG = {
         quote:
           'Quality and Standards is not a slogan on our gate—it is our daily promise in every classroom, laboratory, and boarding wing. We walk closely with parents so every child grows in knowledge and integrity.',
         name: 'Dr. Joshua Benecha',
-        relation: 'Director, Royal Metropolis School',
+        relation: 'Director, Royal Metropolis Academy',
         initials: 'JB',
         isPlaceholder: false,
       },
       {
         id: 't-nekesa',
         quote:
-          'At Royal Metropolis School, every learner is known by name and guided toward their fullest potential. When families entrust their children to us, we nurture both academic excellence and upright character.',
+          'At Royal Metropolis Academy, every learner is known by name and guided toward their fullest potential. When families entrust their children to us, we nurture both academic excellence and upright character.',
         name: 'Dr. Nekesa Carolyne',
-        relation: 'Director, Royal Metropolis School',
+        relation: 'Director, Royal Metropolis Academy',
         initials: 'NC',
         isPlaceholder: false,
       },
       {
         id: 't1',
         quote:
-          'Since joining Royal Metropolis School, our daughter speaks with quiet confidence and looks forward to every school morning. The teachers know her strengths and keep us informed every week.',
+          'Since joining Royal Metropolis Academy, our daughter speaks with quiet confidence and looks forward to every school morning. The teachers know her strengths and keep us informed every week.',
         name: 'Grace Wanjiku',
         relation: 'Parent of Grade 5 Learner (Day Scholar)',
         initials: 'GW',
@@ -641,7 +617,7 @@ export const SCHOOL_CONFIG = {
       {
         id: 't3',
         quote:
-          'What sets Royal Metropolis School apart is accessibility. You can speak directly with the Directors or Manager whenever you visit, and standards are never compromised.',
+          'What sets Royal Metropolis Academy apart is accessibility. You can speak directly with the Directors whenever you visit, and standards are never compromised.',
         name: 'Beatrice Chebet',
         relation: 'Parent of PP2 & Grade 3 Learners',
         initials: 'BC',
@@ -680,7 +656,7 @@ export const SCHOOL_CONFIG = {
         category: 'Transport',
         title: 'Expanded School Bus Routes for Term One',
         summary:
-          'Updated morning and evening pickup timetables are available through the School Manager’s office.',
+          'Updated morning and evening pickup timetables are available through the Admissions office.',
         imageIndex: 2,
         isPlaceholder: false,
       },
@@ -724,7 +700,7 @@ export const SCHOOL_CONFIG = {
     {
       id: 'faq-apply',
       category: 'Admissions',
-      question: 'How do I apply for admission at Royal Metropolis School?',
+      question: 'How do I apply for admission at Royal Metropolis Academy?',
       answer:
         'You can complete the 5-step online application form directly on this page, or visit our Admissions Office in Konate. Once submitted, our team responds within 24 hours to schedule a campus tour and learner placement assessment.',
       isPlaceholder: false,
@@ -740,15 +716,15 @@ export const SCHOOL_CONFIG = {
     {
       id: 'faq-grades',
       category: 'Academics',
-      question: 'Which grades and levels does Royal Metropolis School offer?',
+      question: 'Which grades and levels does Royal Metropolis Academy offer?',
       answer:
-        'Royal Metropolis School offers all foundational Competency-Based Curriculum stages: Pre-Primary (PP1–PP2), Lower Primary (Grades 1–3), Upper Primary (Grades 4–6), and Junior School (Grades 7–9), in both day and boarding options.',
+        'Royal Metropolis Academy offers all foundational Competency-Based Curriculum stages: Pre-Primary (PP1–PP2), Lower Primary (Grades 1–3), Upper Primary (Grades 4–6), and Junior School (Grades 7–9), in both day and boarding options.',
       isPlaceholder: false,
     },
     {
       id: 'faq-cbc',
       category: 'Academics',
-      question: 'How does the Competency-Based Curriculum work at Royal Metropolis School?',
+      question: 'How does the Competency-Based Curriculum work at Royal Metropolis Academy?',
       answer:
         'Learners engage in structured lessons alongside practical projects, ICT sessions, laboratory investigations, and portfolio assessments. Teachers track each child’s mastery and core competencies rather than relying solely on end-term rote tests.',
       isPlaceholder: false,
@@ -774,7 +750,7 @@ export const SCHOOL_CONFIG = {
       category: 'Daily Life',
       question: 'Do you offer boarding facilities for all levels?',
       answer:
-        'Yes. Royal Metropolis School offers both boarding and day school options. Boarding learners live in tidy, supervised hostels with dedicated matrons and patrons, balanced meals, evening prep supervision, and structured weekend care.',
+        'Yes. Royal Metropolis Academy offers both boarding and day school options. Boarding learners live in tidy, supervised hostels with dedicated matrons and patrons, balanced meals, evening prep supervision, and structured weekend care.',
       isPlaceholder: false,
     },
     {
@@ -782,7 +758,7 @@ export const SCHOOL_CONFIG = {
       category: 'Daily Life',
       question: 'Is school transport available for day scholars?',
       answer:
-        'Yes. Our fleet of yellow Royal Metropolis School buses serves Konate and surrounding estates along scheduled morning and evening routes, each supervised by a trained bus attendant.',
+        'Yes. Our fleet of yellow Royal Metropolis Academy buses serves Konate and surrounding estates along scheduled morning and evening routes, each supervised by a trained bus attendant.',
       isPlaceholder: false,
     },
     {
@@ -814,7 +790,7 @@ export const SCHOOL_CONFIG = {
       category: 'Admissions',
       question: 'Can parents visit the campus before applying?',
       answer:
-        'Yes. We welcome parents to tour Royal Metropolis School Monday through Saturday during office hours. You can select a preferred visit date right inside the application form or message us on WhatsApp.',
+        'Yes. We welcome parents to tour Royal Metropolis Academy Monday through Saturday during office hours. You can select a preferred visit date right inside the application form or message us on WhatsApp.',
       isPlaceholder: false,
     },
   ] as FaqEntry[],

@@ -16,7 +16,7 @@ interface SmartImageProps {
  */
 export const SmartImage: React.FC<SmartImageProps> = ({
   slot,
-  slotName = 'Royal Metropolis School',
+  slotName = 'Royal Metropolis Academy',
   className = '',
   imgClassName = '',
   eager = false,
@@ -56,7 +56,7 @@ export const SmartImage: React.FC<SmartImageProps> = ({
         onError={() => setHasError(true)}
         style={{ objectPosition: slot.objectPosition || '50% 50%' }}
         className={[
-          'w-full h-full object-cover contrast-[1.04] saturate-[1.08] brightness-[1.02]',
+          'w-full h-full object-cover contrast-[1.06] saturate-[1.06] brightness-[1.02]',
           imgClassName,
         ].join(' ')}
       />

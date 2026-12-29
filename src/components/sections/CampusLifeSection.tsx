@@ -9,54 +9,63 @@ const GALLERY_ITEMS: Array<{
   tag: string;
   slot: ImageSlot;
   spanClass: string;
+  aspectClass: string;
 }> = [
   {
     key: 'sports',
     tag: 'Sports & Scouting',
     slot: SCHOOL_CONFIG.images.sports,
-    spanClass: 'md:col-span-6 lg:col-span-4 aspect-[4/5]',
+    spanClass: 'md:col-span-6 lg:col-span-4',
+    aspectClass: 'aspect-[4/3]',
   },
   {
     key: 'classroom',
     tag: 'Classroom & ICT',
     slot: SCHOOL_CONFIG.images.classroom,
-    spanClass: 'md:col-span-6 lg:col-span-4 aspect-[4/3] lg:aspect-[4/5]',
+    spanClass: 'md:col-span-6 lg:col-span-4',
+    aspectClass: 'aspect-[4/3]',
   },
   {
     key: 'boarding',
     tag: 'Boarding Life',
     slot: SCHOOL_CONFIG.images.boarding,
-    spanClass: 'md:col-span-6 lg:col-span-4 aspect-[4/3] lg:aspect-[4/5]',
+    spanClass: 'md:col-span-6 lg:col-span-4',
+    aspectClass: 'aspect-[4/3]',
   },
   {
     key: 'excursion',
     tag: 'Excursions & Transport',
     slot: SCHOOL_CONFIG.images.excursion,
-    spanClass: 'md:col-span-6 lg:col-span-6 aspect-[16/10]',
+    spanClass: 'md:col-span-6 lg:col-span-6',
+    aspectClass: 'aspect-[16/10]',
   },
   {
     key: 'clubs',
     tag: 'Junior School & Mentorship',
     slot: SCHOOL_CONFIG.images.clubs,
-    spanClass: 'md:col-span-6 lg:col-span-3 aspect-[4/3] lg:aspect-auto lg:h-full',
+    spanClass: 'md:col-span-6 lg:col-span-3',
+    aspectClass: 'aspect-[4/3]',
   },
   {
     key: 'music',
     tag: 'Staff & Community',
     slot: SCHOOL_CONFIG.images.music,
-    spanClass: 'md:col-span-6 lg:col-span-3 aspect-[4/3] lg:aspect-auto lg:h-full',
+    spanClass: 'md:col-span-6 lg:col-span-3',
+    aspectClass: 'aspect-[4/3]',
   },
   {
     key: 'graduationWalk',
     tag: 'Graduation Procession',
     slot: SCHOOL_CONFIG.images.graduationWalk,
-    spanClass: 'md:col-span-6 lg:col-span-6 aspect-[16/10]',
+    spanClass: 'md:col-span-6 lg:col-span-6',
+    aspectClass: 'aspect-[16/10]',
   },
   {
     key: 'graduationCeremony',
     tag: 'Graduation Ceremony',
     slot: SCHOOL_CONFIG.images.graduationCeremony,
-    spanClass: 'md:col-span-6 lg:col-span-6 aspect-[16/10]',
+    spanClass: 'md:col-span-6 lg:col-span-6',
+    aspectClass: 'aspect-[16/10]',
   },
 ];
 
@@ -81,22 +90,23 @@ export const CampusLifeSection: React.FC = () => {
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.55, ease: 'easeOut', delay: idx * 0.05 }}
               className={[
-                'group relative rounded-xl overflow-hidden bg-white border border-[#DCE8E2] shadow-[0_8px_24px_-12px_rgba(7,27,58,0.12)]',
+                'group flex flex-col rounded-xl overflow-hidden bg-white border border-[#DCE8E2] shadow-[0_8px_24px_-12px_rgba(7,27,58,0.12)]',
                 item.spanClass,
               ].join(' ')}
             >
-              <SmartImage
-                slot={item.slot}
-                slotName={item.tag}
-                className="w-full h-full"
-                imgClassName="transition-transform duration-500 ease-out group-hover:scale-[1.04]"
-              />
-              {/* Measured contrast scrim along bottom caption strip so images remain vivid */}
-              <figcaption className="absolute inset-x-0 bottom-0 pt-16 bg-gradient-to-t from-[#071B3A]/92 via-[#071B3A]/60 to-transparent sm:opacity-0 sm:group-hover:opacity-100 sm:focus-within:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
-                <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#B8F79D]">
+              <div className={['overflow-hidden', item.aspectClass].join(' ')}>
+                <SmartImage
+                  slot={item.slot}
+                  slotName={item.tag}
+                  className="w-full h-full"
+                  imgClassName="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                />
+              </div>
+              <figcaption className="flex-1 p-4 bg-white border-t border-[#DCE8E2]">
+                <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0E8A8F]">
                   {item.tag}
                 </span>
-                <p className="mt-1 font-display text-lg font-bold text-white leading-snug">
+                <p className="mt-1 font-display text-base font-bold text-[#071B3A] leading-snug">
                   {item.slot.caption || item.slot.alt}
                 </p>
               </figcaption>
