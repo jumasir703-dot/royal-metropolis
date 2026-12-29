@@ -11,7 +11,7 @@ interface FormFieldProps {
 }
 
 export const inputBaseClass =
-  'w-full min-h-[44px] rounded-xl border border-[#DCE8E2] bg-white px-4 py-2.5 text-[15px] text-[#0F1B2D] placeholder:text-[#7A8AA0] transition-colors focus:border-[#0E8A8F] focus:outline-none focus:ring-2 focus:ring-[#0E8A8F]/20 aria-[invalid=true]:border-[#C62828] aria-[invalid=true]:focus:ring-[#C62828]/20';
+  'w-full min-h-[44px] rounded-xl border border-[#CFD3D8] bg-white px-4 py-2.5 text-[15px] text-[#1E2228] placeholder:text-[#7B818B] transition-colors focus:border-[#8C253D] focus:outline-none focus:ring-2 focus:ring-[#8C253D]/20 aria-[invalid=true]:border-[#C62828] aria-[invalid=true]:focus:ring-[#C62828]/20';
 
 export const FormField: React.FC<FormFieldProps> = ({
   id,
@@ -26,7 +26,7 @@ export const FormField: React.FC<FormFieldProps> = ({
     <div className={className}>
       <label
         htmlFor={id}
-        className="block text-sm font-semibold text-[#071B3A] mb-1.5"
+        className="block text-sm font-semibold text-[#23272E] mb-1.5"
       >
         {label}
         {required && (
@@ -37,7 +37,7 @@ export const FormField: React.FC<FormFieldProps> = ({
       </label>
       {children}
       {hint && !error && (
-        <p id={`${id}-hint`} className="mt-1.5 text-xs text-[#475870]">
+        <p id={`${id}-hint`} className="mt-1.5 text-xs text-[#525861]">
           {hint}
         </p>
       )}

@@ -40,7 +40,7 @@ export const LeadershipSection: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.6, ease: 'easeOut' }}
-          className="mt-14 rounded-xl rm-gradient text-white p-8 sm:p-10 lg:p-12 shadow-[0_20px_48px_-16px_rgba(10,42,107,0.35)] relative overflow-hidden"
+          className="mt-14 rounded-xl rm-gradient text-white p-8 sm:p-10 lg:p-12 shadow-[0_20px_48px_-16px_rgba(107,29,47,0.35)] relative overflow-hidden"
         >
           <div className="relative flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-10">
             <SmartImage

@@ -50,7 +50,7 @@ export const FaqSection: React.FC = () => {
   }, []);
 
   return (
-    <section id="faq" className="py-20 sm:py-24 bg-[#F6FAF8]">
+    <section id="faq" className="py-20 sm:py-24 bg-[#ECEEF0]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: faqSchemaJson }}
@@ -88,7 +88,7 @@ export const FaqSection: React.FC = () => {
                   'min-h-[44px] px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap shrink-0 transition-all cursor-pointer',
                   active
                     ? 'rm-gradient text-white shadow-sm'
-                    : 'bg-white border border-[#DCE8E2] text-[#314158] hover:border-[#0E8A8F] hover:text-[#071B3A]',
+                    : 'bg-white border border-[#CFD3D8] text-[#3A3F47] hover:border-[#8C253D] hover:text-[#23272E]',
                 ].join(' ')}
               >
                 {category}
@@ -116,13 +116,13 @@ export const FaqSection: React.FC = () => {
         </div>
 
         {/* "Still have a question?" communication card */}
-        <div className="mt-12 rounded-xl bg-white border border-[#DCE8E2] p-6 sm:p-8 shadow-[0_8px_28px_-14px_rgba(7,27,58,0.1)]">
+        <div className="mt-12 rounded-xl bg-white border border-[#CFD3D8] p-6 sm:p-8 shadow-[0_8px_28px_-14px_rgba(35,39,46,0.1)]">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
-              <h3 className="font-display text-xl font-bold text-[#071B3A]">
+              <h3 className="font-display text-xl font-bold text-[#23272E]">
                 Still have a question?
               </h3>
-              <p className="mt-1 text-sm sm:text-base text-[#3C4B62]">
+              <p className="mt-1 text-sm sm:text-base text-[#464C55]">
                 Speak directly with our Directors for personal guidance.
               </p>
             </div>
@@ -152,22 +152,22 @@ export const FaqSection: React.FC = () => {
             </div>
           </div>
 
-          <div className="mt-5 pt-5 border-t border-[#DCE8E2] grid sm:grid-cols-3 gap-3">
+          <div className="mt-5 pt-5 border-t border-[#CFD3D8] grid sm:grid-cols-3 gap-3">
             {SCHOOL_CONFIG.leadership.leaders.map((leader) => (
               <a
                 key={leader.id}
                 href={leader.phoneHref}
-                className="flex items-center justify-between gap-2 rounded-lg bg-[#F6FAF8] border border-[#DCE8E2] px-4 py-2.5 text-sm hover:border-[#0E8A8F] transition-colors min-h-[44px]"
+                className="flex items-center justify-between gap-2 rounded-lg bg-[#ECEEF0] border border-[#CFD3D8] px-4 py-2.5 text-sm hover:border-[#8C253D] transition-colors min-h-[44px]"
               >
                 <span className="truncate">
-                  <span className="block text-xs font-semibold text-[#0E8A8F]">
+                  <span className="block text-xs font-semibold text-[#8C253D]">
                     {leader.role}
                   </span>
-                  <span className="font-semibold text-[#071B3A]">
+                  <span className="font-semibold text-[#23272E]">
                     {leader.name}
                   </span>
                 </span>
-                <span className="inline-flex items-center gap-1 font-bold text-[#0A2A6B] tabular-nums shrink-0">
+                <span className="inline-flex items-center gap-1 font-bold text-[#6B1D2F] tabular-nums shrink-0">
                   <Phone className="w-3.5 h-3.5" aria-hidden="true" />
                   {leader.phoneDisplay}
                 </span>

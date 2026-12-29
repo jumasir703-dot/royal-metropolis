@@ -73,7 +73,7 @@ export const CampusLifeSection: React.FC = () => {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="campus-life" className="py-20 sm:py-24 bg-[#F6FAF8]">
+    <section id="campus-life" className="py-20 sm:py-24 bg-[#ECEEF0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow={SCHOOL_CONFIG.campusLife.eyebrow}
@@ -90,7 +90,7 @@ export const CampusLifeSection: React.FC = () => {
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.55, ease: 'easeOut', delay: idx * 0.05 }}
               className={[
-                'group flex flex-col rounded-xl overflow-hidden bg-white border border-[#DCE8E2] shadow-[0_8px_24px_-12px_rgba(7,27,58,0.12)]',
+                'group flex flex-col rounded-xl overflow-hidden bg-white border border-[#CFD3D8] shadow-[0_8px_24px_-12px_rgba(35,39,46,0.12)]',
                 item.spanClass,
               ].join(' ')}
             >
@@ -102,11 +102,11 @@ export const CampusLifeSection: React.FC = () => {
                   imgClassName="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                 />
               </div>
-              <figcaption className="flex-1 p-4 bg-white border-t border-[#DCE8E2]">
-                <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0E8A8F]">
+              <figcaption className="flex-1 p-4 bg-white border-t border-[#CFD3D8]">
+                <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#8C253D]">
                   {item.tag}
                 </span>
-                <p className="mt-1 font-display text-base font-bold text-[#071B3A] leading-snug">
+                <p className="mt-1 font-display text-base font-bold text-[#23272E] leading-snug">
                   {item.slot.caption || item.slot.alt}
                 </p>
               </figcaption>

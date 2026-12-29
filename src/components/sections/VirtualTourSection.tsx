@@ -14,9 +14,9 @@ export const VirtualTourSection: React.FC<VirtualTourSectionProps> = ({
   const hasVideo = Boolean(SCHOOL_CONFIG.VIDEO_URL.trim());
 
   return (
-    <section className="py-16 sm:py-20 bg-[#F6FAF8]">
+    <section className="py-16 sm:py-20 bg-[#ECEEF0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="rounded-xl overflow-hidden bg-white border border-[#DCE8E2] shadow-[0_14px_38px_-14px_rgba(7,27,58,0.14)] grid lg:grid-cols-12">
+        <div className="rounded-xl overflow-hidden bg-white border border-[#CFD3D8] shadow-[0_14px_38px_-14px_rgba(35,39,46,0.14)] grid lg:grid-cols-12">
           {/* Poster Image Side */}
           <div className="lg:col-span-7 relative min-h-[280px] sm:min-h-[380px]">
             <SmartImage
@@ -30,9 +30,9 @@ export const VirtualTourSection: React.FC<VirtualTourSectionProps> = ({
                 type="button"
                 onClick={onOpenTour}
                 aria-label="Play campus virtual tour video"
-                className="absolute inset-0 flex items-center justify-center group cursor-pointer bg-[#071B3A]/20 hover:bg-[#071B3A]/30 transition-colors"
+                className="absolute inset-0 flex items-center justify-center group cursor-pointer bg-[#23272E]/20 hover:bg-[#23272E]/30 transition-colors"
               >
-                <span className="w-20 h-20 rounded-full bg-[#6CCB3F] text-[#071B3A] flex items-center justify-center shadow-xl transition-transform duration-200 group-hover:scale-105">
+                <span className="w-20 h-20 rounded-full bg-[#1F5E46] text-white flex items-center justify-center shadow-xl transition-transform duration-200 group-hover:scale-105">
                   <Play className="w-8 h-8 fill-current ml-1" />
                 </span>
               </button>
@@ -41,19 +41,19 @@ export const VirtualTourSection: React.FC<VirtualTourSectionProps> = ({
 
           {/* Info / Book a Campus Tour Card */}
           <div className="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-center">
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#0E8A8F]">
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#8C253D]">
               {hasVideo ? 'Virtual Campus Tour' : 'Visit In Person'}
             </p>
-            <h2 className="mt-2 font-display text-2xl sm:text-3xl font-bold text-[#071B3A] leading-tight [text-wrap:balance]">
+            <h2 className="mt-2 font-display text-2xl sm:text-3xl font-bold text-[#23272E] leading-tight [text-wrap:balance]">
               {hasVideo
                 ? 'Walk Our Halls From Anywhere.'
                 : 'Book a Campus Tour.'}
             </h2>
-            <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-[#287D19]">
+            <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-[#1F5E46]">
               <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
               <span>{SCHOOL_CONFIG.identity.name} · {SCHOOL_CONFIG.identity.location}</span>
             </p>
-            <p className="mt-4 text-sm sm:text-base leading-[1.7] text-[#314158]">
+            <p className="mt-4 text-sm sm:text-base leading-[1.7] text-[#3A3F47]">
               {hasVideo
                 ? 'Explore our classrooms, ICT centre, boarding residences, and courtyard life in Konate.'
                 : 'Nothing replaces seeing our classrooms, meeting our teachers, and experiencing the calm rhythm of Royal Metropolis Academy in person.'}

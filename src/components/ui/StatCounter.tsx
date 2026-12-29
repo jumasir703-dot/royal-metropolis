@@ -47,7 +47,7 @@ export const StatCounter: React.FC<StatCounterProps> = ({
   return (
     <div
       ref={ref}
-      className="rounded-xl bg-[#071B3A]/55 border border-white/25 backdrop-blur-sm px-5 py-6 text-center"
+      className="rounded-xl bg-[#23272E]/55 border border-white/25 backdrop-blur-sm px-5 py-6 text-center"
     >
       <div className="font-display text-3xl sm:text-4xl font-extrabold text-white tabular-nums">
         {count}

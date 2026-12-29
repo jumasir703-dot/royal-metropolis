@@ -21,7 +21,7 @@ export const Stepper: React.FC<StepperProps> = ({
 
   return (
     <div className="mb-8">
-      <div className="flex items-center justify-between text-xs font-semibold text-[#475870] mb-2">
+      <div className="flex items-center justify-between text-xs font-semibold text-[#525861] mb-2">
         <span>
           Step {currentStep + 1} of {steps.length} · {steps[currentStep]?.title}
         </span>
@@ -30,7 +30,7 @@ export const Stepper: React.FC<StepperProps> = ({
 
       {/* Smooth progress bar */}
       <div
-        className="h-2 w-full rounded-full bg-[#E5EFEA] overflow-hidden"
+        className="h-2 w-full rounded-full bg-[#DBE0E5] overflow-hidden"
         role="progressbar"
         aria-valuenow={currentStep + 1}
         aria-valuemin={1}
@@ -58,10 +58,10 @@ export const Stepper: React.FC<StepperProps> = ({
                 className={[
                   'w-full flex items-center gap-2 rounded-lg px-2.5 py-2 text-left text-xs font-semibold transition-colors min-h-[40px]',
                   isCurrent
-                    ? 'bg-[#0A2A6B]/8 text-[#0A2A6B] border border-[#0A2A6B]/20'
+                    ? 'bg-[#6B1D2F]/8 text-[#6B1D2F] border border-[#6B1D2F]/20'
                     : isCompleted
-                    ? 'text-[#287D19] hover:bg-[#F0F7F4] cursor-pointer'
-                    : 'text-[#6A7B92] cursor-default',
+                    ? 'text-[#1F5E46] hover:bg-[#E4E7EB] cursor-pointer'
+                    : 'text-[#6E747E] cursor-default',
                 ].join(' ')}
               >
                 <span
@@ -70,8 +70,8 @@ export const Stepper: React.FC<StepperProps> = ({
                     isCurrent
                       ? 'rm-gradient text-white'
                       : isCompleted
-                      ? 'bg-[#43B02A] text-[#071B3A]'
-                      : 'bg-[#E5EFEA] text-[#475870]',
+                      ? 'bg-[#5D646E] text-[#23272E]'
+                      : 'bg-[#DBE0E5] text-[#525861]',
                   ].join(' ')}
                 >
                   {isCompleted ? (

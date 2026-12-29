@@ -13,6 +13,7 @@ async function startServer() {
     '/assets',
     express.static(path.resolve(__dirname, 'public/assets'))
   );
+  app.use(express.static(path.resolve(__dirname, 'public')));
 
   if (process.env.NODE_ENV === 'production') {
     const distDir = path.resolve(__dirname, 'dist');

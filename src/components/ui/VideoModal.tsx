@@ -52,20 +52,20 @@ export const VideoModal: React.FC<VideoModalProps> = ({ isOpen, onClose }) => {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#071B3A]/85 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#23272E]/85 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-labelledby="video-modal-title"
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-4xl rounded-xl bg-white overflow-hidden shadow-2xl border border-[#DCE8E2]"
+        className="relative w-full max-w-4xl rounded-xl bg-white overflow-hidden shadow-2xl border border-[#CFD3D8]"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between px-5 py-3.5 border-b border-[#DCE8E2]">
+        <div className="flex items-center justify-between px-5 py-3.5 border-b border-[#CFD3D8]">
           <h3
             id="video-modal-title"
-            className="font-display font-bold text-[#071B3A] text-base sm:text-lg"
+            className="font-display font-bold text-[#23272E] text-base sm:text-lg"
           >
             {videoUrl ? 'Royal Metropolis Virtual Campus Tour' : 'Book a Campus Tour'}
           </h3>
@@ -73,7 +73,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({ isOpen, onClose }) => {
             type="button"
             onClick={onClose}
             aria-label="Close modal"
-            className="w-10 h-10 rounded-full flex items-center justify-center text-[#3C4B62] hover:bg-[#F0F7F4] hover:text-[#071B3A] transition-colors cursor-pointer"
+            className="w-10 h-10 rounded-full flex items-center justify-center text-[#464C55] hover:bg-[#E4E7EB] hover:text-[#23272E] transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
@@ -107,13 +107,13 @@ export const VideoModal: React.FC<VideoModalProps> = ({ isOpen, onClose }) => {
               className="aspect-[16/10] md:aspect-auto md:h-full"
             />
             <div className="p-6 sm:p-8 flex flex-col justify-center">
-              <p className="text-xs font-bold uppercase tracking-[0.12em] text-[#0E8A8F]">
+              <p className="text-xs font-bold uppercase tracking-[0.12em] text-[#8C253D]">
                 Konate Campus Visits
               </p>
-              <h4 className="mt-2 font-display text-2xl font-bold text-[#071B3A]">
+              <h4 className="mt-2 font-display text-2xl font-bold text-[#23272E]">
                 Experience Our Classrooms and Boarding Wings in Person
               </h4>
-              <p className="mt-3 text-sm sm:text-[15px] leading-[1.65] text-[#3C4B62]">
+              <p className="mt-3 text-sm sm:text-[15px] leading-[1.65] text-[#464C55]">
                 Our campus walkthrough video is being updated for the 2027 intake.
                 Parents are welcome to tour Royal Metropolis Monday through Saturday
                 with our Leadership team.

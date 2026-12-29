@@ -17,11 +17,11 @@ export const AboutSection: React.FC = () => {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="about" className="relative py-20 sm:py-24 bg-[#F6FAF8] overflow-hidden">
+    <section id="about" className="relative py-20 sm:py-24 bg-[#ECEEF0] overflow-hidden">
       {/* Subtle decorative mesh blob */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#0E8A8F]/8 blur-3xl"
+        className="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#8C253D]/8 blur-3xl"
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
@@ -41,9 +41,9 @@ export const AboutSection: React.FC = () => {
             <SmartImage
               slot={SCHOOL_CONFIG.images.about}
               slotName="Royal Metropolis Campus"
-              className="relative rounded-xl aspect-[4/4.3] w-full shadow-[0_18px_40px_-14px_rgba(7,27,58,0.22)] border border-white"
+              className="relative rounded-xl aspect-[4/4.3] w-full shadow-[0_18px_40px_-14px_rgba(35,39,46,0.22)] border border-white"
             />
-            <div className="mt-8 flex items-center gap-4 rounded-xl bg-white border border-[#DCE8E2] p-4 shadow-sm">
+            <div className="mt-8 flex items-center gap-4 rounded-xl bg-white border border-[#CFD3D8] p-4 shadow-sm">
               <img
                 src={SCHOOL_CONFIG.images.crest.src}
                 alt={SCHOOL_CONFIG.images.crest.alt}
@@ -52,10 +52,10 @@ export const AboutSection: React.FC = () => {
                 className="w-14 h-14 object-contain rounded-lg shrink-0"
               />
               <div>
-                <p className="font-display font-bold text-[#071B3A] text-sm">
+                <p className="font-display font-bold text-[#23272E] text-sm">
                   {SCHOOL_CONFIG.identity.name}
                 </p>
-                <p className="text-xs text-[#475870] mt-0.5">
+                <p className="text-xs text-[#525861] mt-0.5">
                   {SCHOOL_CONFIG.identity.boardingNote}
                 </p>
               </div>
@@ -75,7 +75,7 @@ export const AboutSection: React.FC = () => {
               title={SCHOOL_CONFIG.about.title}
             />
 
-            <div className="mt-6 space-y-4 text-base sm:text-[17px] leading-[1.7] text-[#314158]">
+            <div className="mt-6 space-y-4 text-base sm:text-[17px] leading-[1.7] text-[#3A3F47]">
               {SCHOOL_CONFIG.about.paragraphs.map((para, idx) => (
                 <p key={idx}>
                   {para.text}{' '}
@@ -86,16 +86,16 @@ export const AboutSection: React.FC = () => {
 
             {/* Side-by-side Mission and Vision block */}
             <div className="mt-8 grid sm:grid-cols-2 gap-5">
-              <div className="rounded-xl bg-white border border-[#DCE8E2] p-6 shadow-[0_6px_22px_-10px_rgba(7,27,58,0.08)]">
-                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#0E8A8F]">
+              <div className="rounded-xl bg-white border border-[#CFD3D8] p-6 shadow-[0_6px_22px_-10px_rgba(35,39,46,0.08)]">
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#8C253D]">
                   Our Mission
                 </p>
-                <p className="mt-2 font-display text-lg font-bold text-[#071B3A] leading-snug">
+                <p className="mt-2 font-display text-lg font-bold text-[#23272E] leading-snug">
                   “{SCHOOL_CONFIG.identity.mission}”
                 </p>
               </div>
 
-              <div className="rounded-xl rm-gradient text-white p-6 shadow-[0_12px_28px_-10px_rgba(10,42,107,0.3)]">
+              <div className="rounded-xl rm-gradient text-white p-6 shadow-[0_12px_28px_-10px_rgba(107,29,47,0.3)]">
                 <p className="text-xs font-bold uppercase tracking-[0.14em] text-white/95">
                   Our Vision
                 </p>

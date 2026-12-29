@@ -63,26 +63,29 @@ export const Navbar: React.FC = () => {
         className={[
           'fixed top-0 inset-x-0 z-40 transition-all duration-300',
           scrolled
-            ? 'bg-white/95 backdrop-blur-md shadow-[0_6px_28px_-12px_rgba(7,27,58,0.16)] border-b border-[#DCE8E2]'
+            ? 'bg-white/95 backdrop-blur-md shadow-[0_6px_28px_-12px_rgba(35,39,46,0.16)] border-b border-[#CFD3D8]'
             : 'bg-transparent',
         ].join(' ')}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 lg:h-[72px] flex items-center justify-between gap-4">
-          {/* Zone 1: Brand RM monogram + wordmark */}
+          {/* Zone 1: Brand logo + wordmark */}
           <a
             href="#top"
             className="flex items-center gap-2.5 whitespace-nowrap shrink-0 group"
           >
-            <span
-              aria-hidden="true"
-              className="w-9 h-9 rounded-lg rm-gradient text-white font-display font-extrabold text-sm flex items-center justify-center shadow-sm"
-            >
-              {SCHOOL_CONFIG.identity.shortMonogram}
-            </span>
+            <img
+              src={SCHOOL_CONFIG.images.crest.src}
+              alt={SCHOOL_CONFIG.images.crest.alt}
+              referrerPolicy="no-referrer"
+              className={[
+                'w-10 h-10 rounded-lg bg-white p-0.5 object-contain shadow-sm shrink-0 transition-colors',
+                scrolled ? 'border border-[#CFD3D8]' : '',
+              ].join(' ')}
+            />
             <span
               className={[
                 'font-display font-bold text-base sm:text-lg tracking-tight transition-colors',
-                scrolled ? 'text-[#071B3A]' : 'text-white',
+                scrolled ? 'text-[#23272E]' : 'text-white',
               ].join(' ')}
             >
               {SCHOOL_CONFIG.identity.name}
@@ -105,8 +108,8 @@ export const Navbar: React.FC = () => {
                     'rm-link-underline whitespace-nowrap shrink-0 py-1 transition-colors',
                     scrolled
                       ? isActive
-                        ? 'text-[#0A2A6B] font-semibold'
-                        : 'text-[#314158] hover:text-[#0A2A6B]'
+                        ? 'text-[#6B1D2F] font-semibold'
+                        : 'text-[#3A3F47] hover:text-[#6B1D2F]'
                       : isActive
                       ? 'text-white font-semibold'
                       : 'text-white/90 hover:text-white',
@@ -137,7 +140,7 @@ export const Navbar: React.FC = () => {
               className={[
                 'lg:hidden w-11 h-11 rounded-full flex items-center justify-center transition-colors cursor-pointer',
                 scrolled
-                  ? 'text-[#071B3A] hover:bg-[#F0F7F4]'
+                  ? 'text-[#23272E] hover:bg-[#E4E7EB]'
                   : 'text-white hover:bg-white/15',
               ].join(' ')}
             >
@@ -155,7 +158,7 @@ export const Navbar: React.FC = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.22 }}
-            className="fixed inset-0 z-50 bg-[#071B3A] text-white flex flex-col p-6 overflow-y-auto"
+            className="fixed inset-0 z-50 bg-[#23272E] text-white flex flex-col p-6 overflow-y-auto"
             role="dialog"
             aria-modal="true"
             aria-label="Mobile navigation menu"
@@ -166,9 +169,12 @@ export const Navbar: React.FC = () => {
                 onClick={() => setMobileOpen(false)}
                 className="flex items-center gap-2.5"
               >
-                <span className="w-9 h-9 rounded-lg rm-gradient text-white font-display font-extrabold text-sm flex items-center justify-center">
-                  {SCHOOL_CONFIG.identity.shortMonogram}
-                </span>
+                <img
+                  src={SCHOOL_CONFIG.images.crest.src}
+                  alt={SCHOOL_CONFIG.images.crest.alt}
+                  referrerPolicy="no-referrer"
+                  className="w-10 h-10 rounded-lg bg-white p-0.5 object-contain shadow-sm shrink-0"
+                />
                 <span className="font-display font-bold text-lg text-white">
                   {SCHOOL_CONFIG.identity.name}
                 </span>
@@ -192,7 +198,7 @@ export const Navbar: React.FC = () => {
                   key={link.id}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className="font-display text-2xl font-bold py-2.5 text-white/90 hover:text-[#6CCB3F] transition-colors border-b border-white/10"
+                  className="font-display text-2xl font-bold py-2.5 text-white/90 hover:text-[#F2D3A0] transition-colors border-b border-white/10"
                 >
                   {link.label}
                 </a>

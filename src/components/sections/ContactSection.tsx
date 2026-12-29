@@ -26,7 +26,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenTour }) =>
 
   return (
     <>
-      <section id="contact" className="py-20 sm:py-24 bg-[#F6FAF8]">
+      <section id="contact" className="py-20 sm:py-24 bg-[#ECEEF0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-10 items-stretch">
             {/* Left Side: Contact Info */}
@@ -40,42 +40,42 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenTour }) =>
 
                 <dl className="mt-8 space-y-5">
                   <div className="flex items-start gap-3.5">
-                    <span className="w-10 h-10 rounded-xl bg-white border border-[#DCE8E2] text-[#0E8A8F] flex items-center justify-center shrink-0">
+                    <span className="w-10 h-10 rounded-xl bg-white border border-[#CFD3D8] text-[#8C253D] flex items-center justify-center shrink-0">
                       <MapPin className="w-5 h-5" aria-hidden="true" />
                     </span>
                     <div>
-                      <dt className="text-xs font-bold uppercase tracking-wider text-[#475870]">
+                      <dt className="text-xs font-bold uppercase tracking-wider text-[#525861]">
                         Address
                       </dt>
-                      <dd className="mt-0.5 text-base font-semibold text-[#071B3A]">
+                      <dd className="mt-0.5 text-base font-semibold text-[#23272E]">
                         {SCHOOL_CONFIG.contact.address}
                       </dd>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3.5">
-                    <span className="w-10 h-10 rounded-xl bg-white border border-[#DCE8E2] text-[#0E8A8F] flex items-center justify-center shrink-0">
+                    <span className="w-10 h-10 rounded-xl bg-white border border-[#CFD3D8] text-[#8C253D] flex items-center justify-center shrink-0">
                       <Phone className="w-5 h-5" aria-hidden="true" />
                     </span>
                     <div className="flex-1">
-                      <dt className="text-xs font-bold uppercase tracking-wider text-[#475870]">
+                      <dt className="text-xs font-bold uppercase tracking-wider text-[#525861]">
                         Leadership & Admissions Lines
                       </dt>
-                      <dd className="mt-1.5 space-y-2 text-sm text-[#071B3A]">
+                      <dd className="mt-1.5 space-y-2 text-sm text-[#23272E]">
                         {SCHOOL_CONFIG.leadership.leaders.map((leader) => (
                           <div
                             key={leader.id}
-                            className="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-white border border-[#DCE8E2] px-3 py-2"
+                            className="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-white border border-[#CFD3D8] px-3 py-2"
                           >
-                            <span className="font-medium text-[#3C4B62]">
+                            <span className="font-medium text-[#464C55]">
                               {leader.name}{' '}
-                              <span className="text-xs text-[#0E8A8F]">
+                              <span className="text-xs text-[#8C253D]">
                                 ({leader.role})
                               </span>
                             </span>
                             <a
                               href={leader.phoneHref}
-                              className="font-bold text-[#0A2A6B] hover:text-[#0E8A8F] tabular-nums"
+                              className="font-bold text-[#6B1D2F] hover:text-[#8C253D] tabular-nums"
                             >
                               {leader.phoneDisplay}
                             </a>
@@ -86,17 +86,17 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenTour }) =>
                   </div>
 
                   <div className="flex items-start gap-3.5">
-                    <span className="w-10 h-10 rounded-xl bg-white border border-[#DCE8E2] text-[#0E8A8F] flex items-center justify-center shrink-0">
+                    <span className="w-10 h-10 rounded-xl bg-white border border-[#CFD3D8] text-[#8C253D] flex items-center justify-center shrink-0">
                       <Mail className="w-5 h-5" aria-hidden="true" />
                     </span>
                     <div>
-                      <dt className="text-xs font-bold uppercase tracking-wider text-[#475870]">
+                      <dt className="text-xs font-bold uppercase tracking-wider text-[#525861]">
                         School Email
                       </dt>
                       <dd className="mt-0.5">
                         <a
                           href={`mailto:${SCHOOL_CONFIG.contact.email}`}
-                          className="text-base font-semibold text-[#0A2A6B] hover:text-[#0E8A8F] break-all"
+                          className="text-base font-semibold text-[#6B1D2F] hover:text-[#8C253D] break-all"
                         >
                           {SCHOOL_CONFIG.contact.email}
                         </a>
@@ -105,17 +105,17 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenTour }) =>
                   </div>
 
                   <div className="flex items-start gap-3.5">
-                    <span className="w-10 h-10 rounded-xl bg-white border border-[#DCE8E2] text-[#0E8A8F] flex items-center justify-center shrink-0">
+                    <span className="w-10 h-10 rounded-xl bg-white border border-[#CFD3D8] text-[#8C253D] flex items-center justify-center shrink-0">
                       <Clock className="w-5 h-5" aria-hidden="true" />
                     </span>
                     <div>
-                      <dt className="text-xs font-bold uppercase tracking-wider text-[#475870] flex items-center gap-2">
+                      <dt className="text-xs font-bold uppercase tracking-wider text-[#525861] flex items-center gap-2">
                         <span>Office Hours</span>
                         <PlaceholderTag
                           show={SCHOOL_CONFIG.contact.officeHoursIsPlaceholder}
                         />
                       </dt>
-                      <dd className="mt-0.5 text-sm text-[#314158]">
+                      <dd className="mt-0.5 text-sm text-[#3A3F47]">
                         {SCHOOL_CONFIG.contact.officeHours}
                       </dd>
                     </div>
@@ -138,7 +138,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenTour }) =>
                       <a
                         key={soc.label}
                         href={soc.href}
-                        className="font-semibold text-[#314158] hover:text-[#0A2A6B] transition-colors"
+                        className="font-semibold text-[#3A3F47] hover:text-[#6B1D2F] transition-colors"
                       >
                         {soc.label}
                       </a>
@@ -150,7 +150,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenTour }) =>
 
             {/* Right Side: Embedded Google Map + Direct Share Pin Link */}
             <div className="lg:col-span-7 flex flex-col">
-              <div className="flex-1 min-h-[340px] lg:min-h-[440px] rounded-xl overflow-hidden border border-[#DCE8E2] bg-white shadow-[0_10px_30px_-14px_rgba(7,27,58,0.12)]">
+              <div className="flex-1 min-h-[340px] lg:min-h-[440px] rounded-xl overflow-hidden border border-[#CFD3D8] bg-white shadow-[0_10px_30px_-14px_rgba(35,39,46,0.12)]">
                 <iframe
                   title="Map of Royal Metropolis Academy in Konate, Kenya"
                   src={SCHOOL_CONFIG.MAP_EMBED_URL}
@@ -160,14 +160,14 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenTour }) =>
                 />
               </div>
               <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
-                <p className="text-xs text-[#475870]">
+                <p className="text-xs text-[#525861]">
                   Royal Metropolis Academy · Konate, Nyamira County, Kenya
                 </p>
                 <a
                   href={SCHOOL_CONFIG.MAP_SHARE_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0A2A6B] hover:text-[#0E8A8F] transition-colors"
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#6B1D2F] hover:text-[#8C253D] transition-colors"
                 >
                   <span>Open Exact Pin in Google Maps</span>
                   <ExternalLink className="w-4 h-4" aria-hidden="true" />

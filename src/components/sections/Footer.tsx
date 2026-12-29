@@ -24,7 +24,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
   };
 
   return (
-    <footer className="bg-[#071B3A] text-white relative pb-20 md:pb-0">
+    <footer className="bg-[#23272E] text-white relative pb-20 md:pb-0">
       {/* Thin signature gradient top line */}
       <div aria-hidden="true" className="rm-hairline w-full" />
 
@@ -44,7 +44,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
                 <p className="font-display font-bold text-lg text-white">
                   {SCHOOL_CONFIG.identity.name}
                 </p>
-                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#B8F79D]">
+                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#F2D3A0]">
                   {SCHOOL_CONFIG.identity.motto}
                 </p>
               </div>
@@ -62,22 +62,22 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
             </h3>
             <ul className="space-y-2.5 text-sm text-white/80">
               <li>
-                <a href="#about" className="hover:text-[#6CCB3F] transition-colors">
+                <a href="#about" className="hover:text-[#F2D3A0] transition-colors">
                   About Us
                 </a>
               </li>
               <li>
-                <a href="#leadership" className="hover:text-[#6CCB3F] transition-colors">
+                <a href="#leadership" className="hover:text-[#F2D3A0] transition-colors">
                   Leadership
                 </a>
               </li>
               <li>
-                <a href="#academics" className="hover:text-[#6CCB3F] transition-colors">
+                <a href="#academics" className="hover:text-[#F2D3A0] transition-colors">
                   Academics
                 </a>
               </li>
               <li>
-                <a href="#campus-life" className="hover:text-[#6CCB3F] transition-colors">
+                <a href="#campus-life" className="hover:text-[#F2D3A0] transition-colors">
                   Campus Life
                 </a>
               </li>
@@ -91,24 +91,24 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
             </h3>
             <ul className="space-y-2.5 text-sm text-white/80">
               <li>
-                <a href="#admissions" className="hover:text-[#6CCB3F] transition-colors">
+                <a href="#admissions" className="hover:text-[#F2D3A0] transition-colors">
                   Admissions Process
                 </a>
               </li>
               <li>
-                <a href="#apply" className="hover:text-[#6CCB3F] transition-colors">
+                <a href="#apply" className="hover:text-[#F2D3A0] transition-colors">
                   Apply Online
                 </a>
               </li>
               <li>
-                <a href="#faq" className="hover:text-[#6CCB3F] transition-colors">
+                <a href="#faq" className="hover:text-[#F2D3A0] transition-colors">
                   Parent FAQ
                 </a>
               </li>
               <li>
                 <a
                   href={`mailto:${SCHOOL_CONFIG.contact.email}`}
-                  className="hover:text-[#6CCB3F] transition-colors break-all"
+                  className="hover:text-[#F2D3A0] transition-colors break-all"
                 >
                   {SCHOOL_CONFIG.contact.email}
                 </a>
@@ -117,7 +117,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
                 <li key={leader.id} className="tabular-nums text-white/80">
                   <a
                     href={leader.phoneHref}
-                    className="hover:text-[#6CCB3F] transition-colors"
+                    className="hover:text-[#F2D3A0] transition-colors"
                   >
                     {leader.name}: {leader.phoneDisplay}
                   </a>
@@ -137,7 +137,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
             </p>
 
             {subscribed ? (
-              <div className="rounded-xl bg-white/10 border border-white/20 p-4 flex items-center gap-2.5 text-sm text-[#89EA61]">
+              <div className="rounded-xl bg-white/10 border border-white/20 p-4 flex items-center gap-2.5 text-sm text-[#9CE0C2]">
                 <Check className="w-4 h-4 shrink-0" aria-hidden="true" />
                 <span>Thank you. You are subscribed to term updates.</span>
               </div>
@@ -155,14 +155,14 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
                     setEmailError(null);
                   }}
                   placeholder="Enter your email"
-                  className="w-full min-h-[44px] rounded-full bg-white/10 border border-white/25 px-4 text-sm text-white placeholder:text-white/55 focus:border-[#6CCB3F] focus:outline-none"
+                  className="w-full min-h-[44px] rounded-full bg-white/10 border border-white/25 px-4 text-sm text-white placeholder:text-white/55 focus:border-[#F2D3A0] focus:outline-none"
                 />
                 {emailError && (
                   <p className="text-xs text-[#FF9E9E]">{emailError}</p>
                 )}
                 <button
                   type="submit"
-                  className="w-full min-h-[44px] rounded-full bg-[#6CCB3F] text-[#071B3A] font-semibold text-sm hover:bg-[#5ec032] transition-colors cursor-pointer"
+                  className="w-full min-h-[44px] rounded-full bg-[#1F5E46] text-white font-semibold text-sm hover:bg-[#174835] transition-colors cursor-pointer"
                 >
                   Subscribe
                 </button>

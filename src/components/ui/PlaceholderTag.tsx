@@ -27,7 +27,7 @@ export const PlaceholderTag: React.FC<PlaceholderTagProps> = ({
         'inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-medium uppercase tracking-wider leading-none whitespace-nowrap align-middle',
         inverted
           ? 'bg-white/15 text-white/90 border border-white/25'
-          : 'bg-[#E9F2EE] text-[#28533E] border border-[#C6DCD1]',
+          : 'bg-[#E3E6EA] text-[#1F5E46] border border-[#BFC5CC]',
         className,
       ].join(' ')}
     >

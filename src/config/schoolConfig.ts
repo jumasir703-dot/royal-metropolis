@@ -127,7 +127,7 @@ export const SCHOOL_CONFIG = {
       objectPosition: '50% 50%',
     },
     crest: {
-      src: '/assets/aistudio/IMG-20261129-WA0038_423c9209.jpg',
+      src: '/assets/aistudio/WhatsApp_Image_2026-12-29_at_12.10.06_PM_c467b120.jpeg',
       alt: 'Official Royal Metropolis Academy crest bearing the motto Quality and Standards',
       objectPosition: '50% 50%',
     },

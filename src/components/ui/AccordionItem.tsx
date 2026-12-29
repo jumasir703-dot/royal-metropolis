@@ -23,7 +23,7 @@ export const AccordionItem: React.FC<AccordionItemProps> = ({
   onToggle,
 }) => {
   return (
-    <div className="rounded-xl bg-white border border-[#DCE8E2] overflow-hidden transition-colors hover:border-[#B6CFC4]">
+    <div className="rounded-xl bg-white border border-[#CFD3D8] overflow-hidden transition-colors hover:border-[#B0B7BF]">
       <h3 className="m-0">
         <button
           type="button"
@@ -34,10 +34,10 @@ export const AccordionItem: React.FC<AccordionItemProps> = ({
           className="w-full min-h-[56px] px-5 sm:px-6 py-4 flex items-center justify-between gap-4 text-left cursor-pointer"
         >
           <div className="min-w-0">
-            <span className="block text-[11px] font-semibold uppercase tracking-wider text-[#0E8A8F] mb-0.5">
+            <span className="block text-[11px] font-semibold uppercase tracking-wider text-[#8C253D] mb-0.5">
               {category}
             </span>
-            <span className="font-display text-base sm:text-lg font-bold text-[#071B3A] leading-snug">
+            <span className="font-display text-base sm:text-lg font-bold text-[#23272E] leading-snug">
               {question}
             </span>
           </div>
@@ -46,8 +46,8 @@ export const AccordionItem: React.FC<AccordionItemProps> = ({
             className={[
               'w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-colors',
               isOpen
-                ? 'bg-[#43B02A] text-[#071B3A]'
-                : 'bg-[#F0F7F4] text-[#287D19]',
+                ? 'bg-[#5D646E] text-[#23272E]'
+                : 'bg-[#E4E7EB] text-[#1F5E46]',
             ].join(' ')}
           >
             {isOpen ? (
@@ -71,7 +71,7 @@ export const AccordionItem: React.FC<AccordionItemProps> = ({
             transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
             className="overflow-hidden"
           >
-            <div className="px-5 sm:px-6 pb-5 pt-1 text-sm sm:text-[15px] leading-[1.7] text-[#3C4B62] border-t border-[#EEF5F1]">
+            <div className="px-5 sm:px-6 pb-5 pt-1 text-sm sm:text-[15px] leading-[1.7] text-[#464C55] border-t border-[#E0E4E8]">
               {answer}{' '}
               <PlaceholderTag show={isPlaceholder} className="ml-1" />
             </div>

@@ -17,10 +17,10 @@ export const Hero: React.FC<HeroProps> = ({ onOpenTour }) => {
       id="top"
       className="relative min-h-[100svh] flex flex-col justify-between overflow-hidden rm-gradient"
     >
-      {/* Subtle deep-navy backing on the left side so headline words stay razor sharp */}
+      {/* Subtle charcoal depth on the left side so white words stay razor sharp over the sweater grey */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#071B3A]/72 via-[#071B3A]/28 to-transparent"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#23272E]/58 via-[#23272E]/24 to-transparent"
       />
 
       {/* Top spacer for fixed navbar */}
@@ -34,7 +34,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenTour }) => {
             initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: 'easeOut' }}
-            className="lg:col-span-6 [text-shadow:0_2px_10px_rgba(7,27,58,0.5)]"
+            className="lg:col-span-6 [text-shadow:0_2px_10px_rgba(35,39,46,0.5)]"
           >
             <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.16em] text-white mb-4">
               {SCHOOL_CONFIG.identity.name} | {SCHOOL_CONFIG.identity.location}
@@ -73,7 +73,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenTour }) => {
             transition={{ duration: 0.65, ease: 'easeOut', delay: 0.08 }}
             className="lg:col-span-6"
           >
-            <div className="relative rounded-2xl overflow-hidden border-2 border-white/80 shadow-[0_24px_60px_-18px_rgba(7,27,58,0.5)] bg-[#071B3A] aspect-[4/3] lg:aspect-[16/12]">
+            <div className="relative rounded-2xl overflow-hidden border-2 border-white/80 shadow-[0_24px_60px_-18px_rgba(35,39,46,0.5)] bg-[#23272E] aspect-[4/3] lg:aspect-[16/12]">
               <img
                 src={SCHOOL_CONFIG.images.hero.src}
                 alt={SCHOOL_CONFIG.images.hero.alt}
@@ -89,11 +89,11 @@ export const Hero: React.FC<HeroProps> = ({ onOpenTour }) => {
       </div>
 
       {/* Bottom Solid-Contrast Strip with Scroll Indicator + 3 Stats */}
-      <div className="relative z-10 border-t border-white/20 bg-[#071B3A]/88 backdrop-blur-md">
+      <div className="relative z-10 border-t border-white/20 bg-[#23272E]/88 backdrop-blur-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
           <a
             href="#about"
-            className="hidden md:inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-white hover:text-[#B8F79D] transition-colors shrink-0"
+            className="hidden md:inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-white hover:text-[#F2D3A0] transition-colors shrink-0"
           >
             <ArrowDown className="w-4 h-4" aria-hidden="true" />
             <span>Explore Campus</span>

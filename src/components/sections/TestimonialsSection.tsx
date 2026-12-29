@@ -82,7 +82,7 @@ export const TestimonialsSection: React.FC = () => {
                         'block h-2.5 rounded-full transition-all duration-300',
                         isActive
                           ? 'w-8 rm-gradient'
-                          : 'w-2.5 bg-[#C6DCD1] hover:bg-[#8EB3A2]',
+                          : 'w-2.5 bg-[#BFC5CC] hover:bg-[#89929D]',
                       ].join(' ')}
                     />
                   </button>
@@ -95,7 +95,7 @@ export const TestimonialsSection: React.FC = () => {
                 type="button"
                 onClick={handlePrev}
                 aria-label="Previous testimonial"
-                className="w-11 h-11 rounded-full border border-[#DCE8E2] bg-white text-[#071B3A] hover:border-[#0A2A6B] flex items-center justify-center transition-colors cursor-pointer"
+                className="w-11 h-11 rounded-full border border-[#CFD3D8] bg-white text-[#23272E] hover:border-[#6B1D2F] flex items-center justify-center transition-colors cursor-pointer"
               >
                 <ChevronLeft className="w-5 h-5" />
               </button>
@@ -103,7 +103,7 @@ export const TestimonialsSection: React.FC = () => {
                 type="button"
                 onClick={handleNext}
                 aria-label="Next testimonial"
-                className="w-11 h-11 rounded-full border border-[#DCE8E2] bg-white text-[#071B3A] hover:border-[#0A2A6B] flex items-center justify-center transition-colors cursor-pointer"
+                className="w-11 h-11 rounded-full border border-[#CFD3D8] bg-white text-[#23272E] hover:border-[#6B1D2F] flex items-center justify-center transition-colors cursor-pointer"
               >
                 <ChevronRight className="w-5 h-5" />
               </button>

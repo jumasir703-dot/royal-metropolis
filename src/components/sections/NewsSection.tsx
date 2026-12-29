@@ -45,23 +45,23 @@ export const NewsSection: React.FC<NewsSectionProps> = ({
           </div>
 
           {/* Dynamic Key Dates List */}
-          <aside className="lg:col-span-4 rounded-xl bg-[#F6FAF8] border border-[#DCE8E2] p-6 sm:p-7">
+          <aside className="lg:col-span-4 rounded-xl bg-[#ECEEF0] border border-[#CFD3D8] p-6 sm:p-7">
             <div className="flex items-center gap-2.5 mb-5">
               <span className="w-9 h-9 rounded-lg rm-gradient text-white flex items-center justify-center shrink-0">
                 <Calendar className="w-4 h-4" aria-hidden="true" />
               </span>
-              <h3 className="font-display text-lg font-bold text-[#071B3A]">
+              <h3 className="font-display text-lg font-bold text-[#23272E]">
                 Key Dates
               </h3>
             </div>
 
-            <ul className="divide-y divide-[#DCE8E2]">
+            <ul className="divide-y divide-[#CFD3D8]">
               {keyDates.map((item) => (
                 <li key={item.id} className="py-3.5 first:pt-0 last:pb-0">
-                  <span className="block text-sm font-semibold text-[#071B3A]">
+                  <span className="block text-sm font-semibold text-[#23272E]">
                     {item.label}
                   </span>
-                  <p className="mt-0.5 text-sm text-[#0E8A8F] font-semibold tabular-nums">
+                  <p className="mt-0.5 text-sm text-[#8C253D] font-semibold tabular-nums">
                     {item.date}
                   </p>
                 </li>

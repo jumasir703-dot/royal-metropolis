@@ -29,20 +29,20 @@ export const LegalModal: React.FC<LegalModalProps> = ({ docType, onClose }) => {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#071B3A]/80 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#23272E]/80 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-labelledby="legal-modal-title"
       onClick={onClose}
     >
       <div
-        className="w-full max-w-2xl max-h-[85vh] flex flex-col rounded-xl bg-white border border-[#DCE8E2] shadow-2xl overflow-hidden"
+        className="w-full max-w-2xl max-h-[85vh] flex flex-col rounded-xl bg-white border border-[#CFD3D8] shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between px-6 py-4 border-b border-[#DCE8E2]">
+        <div className="flex items-center justify-between px-6 py-4 border-b border-[#CFD3D8]">
           <h3
             id="legal-modal-title"
-            className="font-display font-bold text-lg text-[#071B3A]"
+            className="font-display font-bold text-lg text-[#23272E]"
           >
             {isPrivacy ? 'Privacy Policy' : 'Terms of Use'}
           </h3>
@@ -50,13 +50,13 @@ export const LegalModal: React.FC<LegalModalProps> = ({ docType, onClose }) => {
             type="button"
             onClick={onClose}
             aria-label="Close legal notice"
-            className="w-10 h-10 rounded-full flex items-center justify-center text-[#3C4B62] hover:bg-[#F0F7F4] cursor-pointer"
+            className="w-10 h-10 rounded-full flex items-center justify-center text-[#464C55] hover:bg-[#E4E7EB] cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
         </div>
 
-        <div className="p-6 overflow-y-auto space-y-4 text-sm sm:text-[15px] leading-[1.7] text-[#3C4B62]">
+        <div className="p-6 overflow-y-auto space-y-4 text-sm sm:text-[15px] leading-[1.7] text-[#464C55]">
           {isPrivacy ? (
             <>
               <p>
@@ -72,7 +72,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ docType, onClose }) => {
                 locally in your browser while you complete the form so your
                 progress is not lost. Upon submission, applicant data is forwarded
                 only to authorized admissions personnel via{' '}
-                <span className="font-medium text-[#071B3A]">
+                <span className="font-medium text-[#23272E]">
                   {SCHOOL_CONFIG.contact.email}
                 </span>
                 .

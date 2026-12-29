@@ -350,28 +350,28 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
         />
 
         {result ? (
-          <div className="mt-12 rounded-xl bg-[#F6FAF8] border border-[#DCE8E2] p-8 sm:p-10 text-center shadow-[0_14px_38px_-14px_rgba(7,27,58,0.12)]">
-            <div className="mx-auto w-14 h-14 rounded-full bg-[#6CCB3F] text-[#071B3A] flex items-center justify-center mb-5">
+          <div className="mt-12 rounded-xl bg-[#ECEEF0] border border-[#CFD3D8] p-8 sm:p-10 text-center shadow-[0_14px_38px_-14px_rgba(35,39,46,0.12)]">
+            <div className="mx-auto w-14 h-14 rounded-full bg-[#1F5E46] text-white flex items-center justify-center mb-5">
               <CheckCircle2 className="w-7 h-7" aria-hidden="true" />
             </div>
 
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#0E8A8F]">
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#8C253D]">
               Application Received
             </p>
-            <h3 className="mt-2 font-display text-2xl sm:text-3xl font-bold text-[#071B3A]">
+            <h3 className="mt-2 font-display text-2xl sm:text-3xl font-bold text-[#23272E]">
               Thank you. Our admissions team will contact you within 24 hours.
             </h3>
 
-            <div className="mt-6 inline-block rounded-xl bg-white border border-[#DCE8E2] px-6 py-4">
-              <span className="block text-xs font-semibold uppercase tracking-wider text-[#475870]">
+            <div className="mt-6 inline-block rounded-xl bg-white border border-[#CFD3D8] px-6 py-4">
+              <span className="block text-xs font-semibold uppercase tracking-wider text-[#525861]">
                 Application Reference Number
               </span>
-              <span className="mt-1 block font-display text-2xl font-extrabold text-[#0A2A6B] tabular-nums">
+              <span className="mt-1 block font-display text-2xl font-extrabold text-[#6B1D2F] tabular-nums">
                 {result.referenceNumber}
               </span>
             </div>
 
-            <div className="mt-6 max-w-lg mx-auto text-sm text-[#3C4B62] space-y-1">
+            <div className="mt-6 max-w-lg mx-auto text-sm text-[#464C55] space-y-1">
               <p>
                 <strong>Learner:</strong> {form.learnerFullName} ({form.gradeApplyingFor}
                 {SCHOOL_CONFIG.BOARDING_OFFERED ? ` · ${form.enrolmentType}` : ''})
@@ -414,7 +414,7 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
               <button
                 type="button"
                 onClick={handleReset}
-                className="text-xs font-semibold text-[#475870] hover:text-[#0A2A6B] underline cursor-pointer"
+                className="text-xs font-semibold text-[#525861] hover:text-[#6B1D2F] underline cursor-pointer"
               >
                 Submit another application
               </button>
@@ -424,16 +424,16 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
           <form
             onSubmit={handleSubmit}
             noValidate
-            className="mt-10 rounded-xl bg-[#F6FAF8] border border-[#DCE8E2] p-6 sm:p-8 lg:p-10 shadow-[0_14px_40px_-16px_rgba(7,27,58,0.12)]"
+            className="mt-10 rounded-xl bg-[#ECEEF0] border border-[#CFD3D8] p-6 sm:p-8 lg:p-10 shadow-[0_14px_40px_-16px_rgba(35,39,46,0.12)]"
           >
             {/* Student Interview Information Banner */}
-            <div className="mb-6 rounded-xl bg-white border border-[#DCE8E2] p-4 sm:p-5">
-              <p className="text-xs font-bold uppercase tracking-[0.12em] text-[#0E8A8F]">
+            <div className="mb-6 rounded-xl bg-white border border-[#CFD3D8] p-4 sm:p-5">
+              <p className="text-xs font-bold uppercase tracking-[0.12em] text-[#8C253D]">
                 Student Interview & Placement Assessment
               </p>
-              <p className="mt-1 text-sm text-[#314158] leading-relaxed">
+              <p className="mt-1 text-sm text-[#3A3F47] leading-relaxed">
                 Every applicant attends a friendly, age-appropriate{' '}
-                <strong className="text-[#071B3A]">Student Interview</strong>{' '}
+                <strong className="text-[#23272E]">Student Interview</strong>{' '}
                 (oral interaction &amp; readiness check for Pre-Primary; English,
                 Kiswahili &amp; Mathematics placement assessment for Primary and
                 Junior School) held Monday–Friday (8:00 am–3:30 pm) and
@@ -444,12 +444,12 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
             </div>
 
             {draftRestored && (
-              <div className="mb-6 rounded-lg bg-white border border-[#DCE8E2] px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[#314158]">
+              <div className="mb-6 rounded-lg bg-white border border-[#CFD3D8] px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[#3A3F47]">
                 <span>Your saved application draft has been restored.</span>
                 <button
                   type="button"
                   onClick={handleReset}
-                  className="font-semibold text-[#0A2A6B] hover:underline cursor-pointer"
+                  className="font-semibold text-[#6B1D2F] hover:underline cursor-pointer"
                 >
                   Start fresh
                 </button>
@@ -467,7 +467,7 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
             {/* STEP 1: LEARNER DETAILS */}
             {step === 0 && (
               <div className="space-y-5">
-                <h3 className="font-display text-xl font-bold text-[#071B3A]">
+                <h3 className="font-display text-xl font-bold text-[#23272E]">
                   1. Learner Details
                 </h3>
 
@@ -617,7 +617,7 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
             {/* STEP 2: PARENT / GUARDIAN DETAILS */}
             {step === 1 && (
               <div className="space-y-5">
-                <h3 className="font-display text-xl font-bold text-[#071B3A]">
+                <h3 className="font-display text-xl font-bold text-[#23272E]">
                   2. Parent or Guardian Details
                 </h3>
 
@@ -699,20 +699,20 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                         className={[
                           inputBaseClass,
                           form.whatsappSameAsPhone
-                            ? 'bg-[#EEF5F1] text-[#475870]'
+                            ? 'bg-[#E0E4E8] text-[#525861]'
                             : '',
                         ].join(' ')}
                       />
                     </FormField>
 
-                    <label className="mt-2 inline-flex items-center gap-2 text-xs font-medium text-[#314158] cursor-pointer min-h-[32px]">
+                    <label className="mt-2 inline-flex items-center gap-2 text-xs font-medium text-[#3A3F47] cursor-pointer min-h-[32px]">
                       <input
                         type="checkbox"
                         checked={form.whatsappSameAsPhone}
                         onChange={(e) =>
                           updateField('whatsappSameAsPhone', e.target.checked)
                         }
-                        className="w-4 h-4 rounded border-[#C6DCD1] text-[#0E8A8F] focus:ring-[#0E8A8F]"
+                        className="w-4 h-4 rounded border-[#BFC5CC] text-[#8C253D] focus:ring-[#8C253D]"
                       />
                       <span>Same as phone number</span>
                     </label>
@@ -771,13 +771,13 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                 </div>
 
                 {/* Optional Second Guardian */}
-                <div className="pt-3 border-t border-[#DCE8E2]">
+                <div className="pt-3 border-t border-[#CFD3D8]">
                   <button
                     type="button"
                     onClick={() =>
                       updateField('hasSecondGuardian', !form.hasSecondGuardian)
                     }
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-[#0A2A6B] hover:text-[#0E8A8F] min-h-[44px] cursor-pointer"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-[#6B1D2F] hover:text-[#8C253D] min-h-[44px] cursor-pointer"
                   >
                     <UserPlus className="w-4 h-4" aria-hidden="true" />
                     <span>
@@ -839,10 +839,10 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
             {step === 2 && (
               <div className="space-y-5">
                 <div>
-                  <h3 className="font-display text-xl font-bold text-[#071B3A]">
+                  <h3 className="font-display text-xl font-bold text-[#23272E]">
                     3. Enrolment &amp; Student Interview Scheduling
                   </h3>
-                  <p className="mt-1 text-sm text-[#475870]">
+                  <p className="mt-1 text-sm text-[#525861]">
                     Select your learning option and preferred date/time for the
                     learner’s placement interview.
                   </p>
@@ -851,7 +851,7 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                 <div className="grid sm:grid-cols-2 gap-5">
                   {SCHOOL_CONFIG.BOARDING_OFFERED && (
                     <div className="sm:col-span-2">
-                      <span className="block text-sm font-semibold text-[#071B3A] mb-2">
+                      <span className="block text-sm font-semibold text-[#23272E] mb-2">
                         Programme Option
                       </span>
                       <div className="grid grid-cols-2 gap-3">
@@ -865,8 +865,8 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                               className={[
                                 'min-h-[48px] rounded-xl border px-4 py-3 text-sm font-semibold text-left transition-all cursor-pointer',
                                 active
-                                  ? 'border-[#0A2A6B] bg-[#0A2A6B]/8 text-[#0A2A6B]'
-                                  : 'border-[#DCE8E2] bg-white text-[#314158] hover:border-[#9EB7AC]',
+                                  ? 'border-[#6B1D2F] bg-[#6B1D2F]/8 text-[#6B1D2F]'
+                                  : 'border-[#CFD3D8] bg-white text-[#3A3F47] hover:border-[#9AA2AC]',
                               ].join(' ')}
                             >
                               {option} Scholar
@@ -1037,10 +1037,10 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
             {step === 3 && (
               <div className="space-y-5">
                 <div>
-                  <h3 className="font-display text-xl font-bold text-[#071B3A]">
+                  <h3 className="font-display text-xl font-bold text-[#23272E]">
                     4. Supporting Documents (Optional)
                   </h3>
-                  <p className="mt-1 text-sm text-[#475870]">
+                  <p className="mt-1 text-sm text-[#525861]">
                     You may attach copies now (PDF, JPG, or PNG, max 5 MB each) or
                     bring physical copies on assessment day.
                   </p>
@@ -1067,20 +1067,20 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                   return (
                     <div
                       key={key}
-                      className="rounded-xl bg-white border border-[#DCE8E2] p-4 sm:p-5"
+                      className="rounded-xl bg-white border border-[#CFD3D8] p-4 sm:p-5"
                     >
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                         <div>
-                          <p className="text-sm font-semibold text-[#071B3A]">
+                          <p className="text-sm font-semibold text-[#23272E]">
                             {label}
                           </p>
                           {uploaded ? (
-                            <p className="mt-1 text-xs font-medium text-[#287D19]">
+                            <p className="mt-1 text-xs font-medium text-[#1F5E46]">
                               Selected: {uploaded.name} (
                               {(uploaded.size / 1024).toFixed(0)} KB)
                             </p>
                           ) : (
-                            <p className="mt-0.5 text-xs text-[#5C6F87]">
+                            <p className="mt-0.5 text-xs text-[#636973]">
                               Optional · PDF, JPG, or PNG up to 5 MB
                             </p>
                           )}
@@ -1097,7 +1097,7 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                               <span>Remove</span>
                             </button>
                           ) : (
-                            <label className="inline-flex items-center gap-2 min-h-[44px] px-4 rounded-lg border border-[#0A2A6B]/25 text-xs font-semibold text-[#0A2A6B] hover:bg-[#F0F7F4] cursor-pointer transition-colors">
+                            <label className="inline-flex items-center gap-2 min-h-[44px] px-4 rounded-lg border border-[#6B1D2F]/25 text-xs font-semibold text-[#6B1D2F] hover:bg-[#E4E7EB] cursor-pointer transition-colors">
                               <FileUp className="w-4 h-4" aria-hidden="true" />
                               <span>Choose File</span>
                               <input
@@ -1125,21 +1125,21 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
             {/* STEP 5: REVIEW & SUBMIT */}
             {step === 4 && (
               <div className="space-y-6">
-                <h3 className="font-display text-xl font-bold text-[#071B3A]">
+                <h3 className="font-display text-xl font-bold text-[#23272E]">
                   5. Review & Submit
                 </h3>
 
                 {/* Summary Cards */}
                 <div className="space-y-4">
-                  <div className="rounded-xl bg-white border border-[#DCE8E2] p-5">
+                  <div className="rounded-xl bg-white border border-[#CFD3D8] p-5">
                     <div className="flex items-center justify-between mb-3">
-                      <h4 className="font-display font-bold text-sm uppercase tracking-wider text-[#0E8A8F]">
+                      <h4 className="font-display font-bold text-sm uppercase tracking-wider text-[#8C253D]">
                         Learner Details
                       </h4>
                       <button
                         type="button"
                         onClick={() => setStep(0)}
-                        className="inline-flex items-center gap-1 text-xs font-semibold text-[#0A2A6B] hover:underline cursor-pointer min-h-[36px]"
+                        className="inline-flex items-center gap-1 text-xs font-semibold text-[#6B1D2F] hover:underline cursor-pointer min-h-[36px]"
                       >
                         <Edit3 className="w-3.5 h-3.5" aria-hidden="true" />
                         <span>Edit</span>
@@ -1147,27 +1147,27 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                     </div>
                     <dl className="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
                       <div>
-                        <dt className="text-xs text-[#5C6F87]">Full Name</dt>
-                        <dd className="font-semibold text-[#071B3A]">{form.learnerFullName}</dd>
+                        <dt className="text-xs text-[#636973]">Full Name</dt>
+                        <dd className="font-semibold text-[#23272E]">{form.learnerFullName}</dd>
                       </div>
                       <div>
-                        <dt className="text-xs text-[#5C6F87]">Date of Birth & Gender</dt>
-                        <dd className="font-semibold text-[#071B3A]">
+                        <dt className="text-xs text-[#636973]">Date of Birth & Gender</dt>
+                        <dd className="font-semibold text-[#23272E]">
                           {form.dateOfBirth} · {form.gender}
                         </dd>
                       </div>
                       <div>
-                        <dt className="text-xs text-[#5C6F87]">Grade Applying For</dt>
-                        <dd className="font-semibold text-[#071B3A]">{form.gradeApplyingFor}</dd>
+                        <dt className="text-xs text-[#636973]">Grade Applying For</dt>
+                        <dd className="font-semibold text-[#23272E]">{form.gradeApplyingFor}</dd>
                       </div>
                       <div>
-                        <dt className="text-xs text-[#5C6F87]">Languages</dt>
-                        <dd className="font-semibold text-[#071B3A]">{form.languagesSpoken}</dd>
+                        <dt className="text-xs text-[#636973]">Languages</dt>
+                        <dd className="font-semibold text-[#23272E]">{form.languagesSpoken}</dd>
                       </div>
                       {form.previousSchool && (
                         <div className="sm:col-span-2">
-                          <dt className="text-xs text-[#5C6F87]">Previous School</dt>
-                          <dd className="font-semibold text-[#071B3A]">
+                          <dt className="text-xs text-[#636973]">Previous School</dt>
+                          <dd className="font-semibold text-[#23272E]">
                             {form.previousSchool}
                             {form.lastGradeCompleted ? ` (${form.lastGradeCompleted})` : ''}
                           </dd>
@@ -1176,15 +1176,15 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                     </dl>
                   </div>
 
-                  <div className="rounded-xl bg-white border border-[#DCE8E2] p-5">
+                  <div className="rounded-xl bg-white border border-[#CFD3D8] p-5">
                     <div className="flex items-center justify-between mb-3">
-                      <h4 className="font-display font-bold text-sm uppercase tracking-wider text-[#0E8A8F]">
+                      <h4 className="font-display font-bold text-sm uppercase tracking-wider text-[#8C253D]">
                         Parent / Guardian
                       </h4>
                       <button
                         type="button"
                         onClick={() => setStep(1)}
-                        className="inline-flex items-center gap-1 text-xs font-semibold text-[#0A2A6B] hover:underline cursor-pointer min-h-[36px]"
+                        className="inline-flex items-center gap-1 text-xs font-semibold text-[#6B1D2F] hover:underline cursor-pointer min-h-[36px]"
                       >
                         <Edit3 className="w-3.5 h-3.5" aria-hidden="true" />
                         <span>Edit</span>
@@ -1192,39 +1192,39 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                     </div>
                     <dl className="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
                       <div>
-                        <dt className="text-xs text-[#5C6F87]">Name & Relationship</dt>
-                        <dd className="font-semibold text-[#071B3A]">
+                        <dt className="text-xs text-[#636973]">Name & Relationship</dt>
+                        <dd className="font-semibold text-[#23272E]">
                           {form.parentFullName} ({form.relationship})
                         </dd>
                       </div>
                       <div>
-                        <dt className="text-xs text-[#5C6F87]">Phone / WhatsApp</dt>
-                        <dd className="font-semibold text-[#071B3A]">
+                        <dt className="text-xs text-[#636973]">Phone / WhatsApp</dt>
+                        <dd className="font-semibold text-[#23272E]">
                           {form.phone} / {resolvedWhatsApp}
                         </dd>
                       </div>
                       <div>
-                        <dt className="text-xs text-[#5C6F87]">Email</dt>
-                        <dd className="font-semibold text-[#071B3A]">{form.email}</dd>
+                        <dt className="text-xs text-[#636973]">Email</dt>
+                        <dd className="font-semibold text-[#23272E]">{form.email}</dd>
                       </div>
                       <div>
-                        <dt className="text-xs text-[#5C6F87]">Residential Address</dt>
-                        <dd className="font-semibold text-[#071B3A]">
+                        <dt className="text-xs text-[#636973]">Residential Address</dt>
+                        <dd className="font-semibold text-[#23272E]">
                           {form.residentialAddress}
                         </dd>
                       </div>
                     </dl>
                   </div>
 
-                  <div className="rounded-xl bg-white border border-[#DCE8E2] p-5">
+                  <div className="rounded-xl bg-white border border-[#CFD3D8] p-5">
                     <div className="flex items-center justify-between mb-3">
-                      <h4 className="font-display font-bold text-sm uppercase tracking-wider text-[#0E8A8F]">
+                      <h4 className="font-display font-bold text-sm uppercase tracking-wider text-[#8C253D]">
                         Preferences & Documents
                       </h4>
                       <button
                         type="button"
                         onClick={() => setStep(2)}
-                        className="inline-flex items-center gap-1 text-xs font-semibold text-[#0A2A6B] hover:underline cursor-pointer min-h-[36px]"
+                        className="inline-flex items-center gap-1 text-xs font-semibold text-[#6B1D2F] hover:underline cursor-pointer min-h-[36px]"
                       >
                         <Edit3 className="w-3.5 h-3.5" aria-hidden="true" />
                         <span>Edit</span>
@@ -1233,38 +1233,38 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                     <dl className="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
                       {SCHOOL_CONFIG.BOARDING_OFFERED && (
                         <div>
-                          <dt className="text-xs text-[#5C6F87]">Programme</dt>
-                          <dd className="font-semibold text-[#071B3A]">
+                          <dt className="text-xs text-[#636973]">Programme</dt>
+                          <dd className="font-semibold text-[#23272E]">
                             {form.enrolmentType} Scholar
                           </dd>
                         </div>
                       )}
                       <div>
-                        <dt className="text-xs text-[#5C6F87]">School Transport</dt>
-                        <dd className="font-semibold text-[#071B3A]">{form.transportNeeded}</dd>
+                        <dt className="text-xs text-[#636973]">School Transport</dt>
+                        <dd className="font-semibold text-[#23272E]">{form.transportNeeded}</dd>
                       </div>
                       <div>
-                        <dt className="text-xs text-[#5C6F87]">Preferred Intake</dt>
-                        <dd className="font-semibold text-[#071B3A]">
+                        <dt className="text-xs text-[#636973]">Preferred Intake</dt>
+                        <dd className="font-semibold text-[#23272E]">
                           {form.preferredIntakeTerm}
                         </dd>
                       </div>
                       <div>
-                        <dt className="text-xs text-[#5C6F87]">Student Interview Date &amp; Slot</dt>
-                        <dd className="font-semibold text-[#071B3A]">
+                        <dt className="text-xs text-[#636973]">Student Interview Date &amp; Slot</dt>
+                        <dd className="font-semibold text-[#23272E]">
                           {form.preferredVisitDate || 'To be arranged'} ·{' '}
                           {form.preferredInterviewSlot}
                         </dd>
                       </div>
                       <div className="sm:col-span-2">
-                        <dt className="text-xs text-[#5C6F87]">Interview Format</dt>
-                        <dd className="font-semibold text-[#071B3A]">
+                        <dt className="text-xs text-[#636973]">Interview Format</dt>
+                        <dd className="font-semibold text-[#23272E]">
                           {form.interviewMode}
                           {form.interviewNotes ? ` — ${form.interviewNotes}` : ''}
                         </dd>
                       </div>
                     </dl>
-                    <div className="mt-3 pt-3 border-t border-[#EEF5F1] flex items-center justify-between text-xs text-[#475870]">
+                    <div className="mt-3 pt-3 border-t border-[#E0E4E8] flex items-center justify-between text-xs text-[#525861]">
                       <span>
                         Attached files:{' '}
                         {[
@@ -1278,7 +1278,7 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                       <button
                         type="button"
                         onClick={() => setStep(3)}
-                        className="font-semibold text-[#0A2A6B] hover:underline cursor-pointer shrink-0 ml-2"
+                        className="font-semibold text-[#6B1D2F] hover:underline cursor-pointer shrink-0 ml-2"
                       >
                         Edit files
                       </button>
@@ -1289,14 +1289,14 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                 {/* Declaration & Privacy Checkboxes */}
                 <div className="space-y-3 pt-2">
                   <div>
-                    <label className="flex items-start gap-3 text-sm text-[#0F1B2D] cursor-pointer">
+                    <label className="flex items-start gap-3 text-sm text-[#1E2228] cursor-pointer">
                       <input
                         type="checkbox"
                         checked={form.accuracyConfirmed}
                         onChange={(e) =>
                           updateField('accuracyConfirmed', e.target.checked)
                         }
-                        className="mt-1 w-4 h-4 rounded border-[#C6DCD1] text-[#0E8A8F] focus:ring-[#0E8A8F]"
+                        className="mt-1 w-4 h-4 rounded border-[#BFC5CC] text-[#8C253D] focus:ring-[#8C253D]"
                       />
                       <span>
                         I confirm the information provided is accurate and complete to the
@@ -1311,14 +1311,14 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
                   </div>
 
                   <div>
-                    <label className="flex items-start gap-3 text-sm text-[#0F1B2D] cursor-pointer">
+                    <label className="flex items-start gap-3 text-sm text-[#1E2228] cursor-pointer">
                       <input
                         type="checkbox"
                         checked={form.privacyAccepted}
                         onChange={(e) =>
                           updateField('privacyAccepted', e.target.checked)
                         }
-                        className="mt-1 w-4 h-4 rounded border-[#C6DCD1] text-[#0E8A8F] focus:ring-[#0E8A8F]"
+                        className="mt-1 w-4 h-4 rounded border-[#BFC5CC] text-[#8C253D] focus:ring-[#8C253D]"
                       />
                       <span>
                         I consent to Royal Metropolis using these details strictly for
@@ -1342,7 +1342,7 @@ export const ApplicationFormSection: React.FC<ApplicationFormSectionProps> = ({
             )}
 
             {/* Navigation Buttons */}
-            <div className="mt-8 pt-6 border-t border-[#DCE8E2] flex items-center justify-between gap-4">
+            <div className="mt-8 pt-6 border-t border-[#CFD3D8] flex items-center justify-between gap-4">
               {step > 0 ? (
                 <Button type="button" variant="outline-navy" onClick={handleBack}>
                   <ArrowLeft className="w-4 h-4" aria-hidden="true" />

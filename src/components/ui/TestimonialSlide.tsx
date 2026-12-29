@@ -21,12 +21,12 @@ export const TestimonialSlide: React.FC<TestimonialSlideProps> = ({
   isPlaceholder = false,
 }) => {
   return (
-    <figure className="rounded-xl bg-white border border-[#DCE8E2] p-8 sm:p-10 shadow-[0_12px_36px_-14px_rgba(7,27,58,0.1)]">
-      <Quote className="w-9 h-9 text-[#43B02A] mb-5" aria-hidden="true" />
-      <blockquote className="text-lg sm:text-xl italic leading-[1.7] text-[#0F1B2D]">
+    <figure className="rounded-xl bg-white border border-[#CFD3D8] p-8 sm:p-10 shadow-[0_12px_36px_-14px_rgba(35,39,46,0.1)]">
+      <Quote className="w-9 h-9 text-[#5D646E] mb-5" aria-hidden="true" />
+      <blockquote className="text-lg sm:text-xl italic leading-[1.7] text-[#1E2228]">
         “{quote}”
       </blockquote>
-      <figcaption className="mt-7 pt-6 border-t border-[#DCE8E2] flex items-center gap-4">
+      <figcaption className="mt-7 pt-6 border-t border-[#CFD3D8] flex items-center gap-4">
         {avatar?.src ? (
           <img
             src={avatar.src}
@@ -34,7 +34,7 @@ export const TestimonialSlide: React.FC<TestimonialSlideProps> = ({
             referrerPolicy="no-referrer"
             loading="lazy"
             style={{ objectPosition: avatar.objectPosition || '50% 20%' }}
-            className="w-14 h-14 rounded-full object-cover border-2 border-[#0E8A8F]/35 shrink-0"
+            className="w-14 h-14 rounded-full object-cover border-2 border-[#8C253D]/35 shrink-0"
           />
         ) : (
           <div
@@ -46,12 +46,12 @@ export const TestimonialSlide: React.FC<TestimonialSlideProps> = ({
         )}
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="font-display font-bold text-[#071B3A] text-base">
+            <span className="font-display font-bold text-[#23272E] text-base">
               {name}
             </span>
             <PlaceholderTag show={isPlaceholder} />
           </div>
-          <p className="text-sm text-[#475870]">{relation}</p>
+          <p className="text-sm text-[#525861]">{relation}</p>
         </div>
       </figcaption>
     </figure>

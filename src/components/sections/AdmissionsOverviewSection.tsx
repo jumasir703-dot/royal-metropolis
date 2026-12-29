@@ -7,7 +7,7 @@ import { FeeStructureTabs } from '@/src/components/ui/FeeStructureTabs';
 
 export const AdmissionsOverviewSection: React.FC = () => {
   return (
-    <section id="admissions" className="py-20 sm:py-24 bg-[#F6FAF8]">
+    <section id="admissions" className="py-20 sm:py-24 bg-[#ECEEF0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow={SCHOOL_CONFIG.admissionsOverview.eyebrow}
@@ -29,10 +29,10 @@ export const AdmissionsOverviewSection: React.FC = () => {
                 <div className="mx-auto w-12 h-12 rounded-full rm-gradient text-white font-display font-bold text-sm flex items-center justify-center shadow-md">
                   {step.number}
                 </div>
-                <h3 className="mt-4 font-display text-lg font-bold text-[#071B3A]">
+                <h3 className="mt-4 font-display text-lg font-bold text-[#23272E]">
                   {step.title}
                 </h3>
-                <p className="mt-2 text-sm leading-[1.65] text-[#3C4B62]">
+                <p className="mt-2 text-sm leading-[1.65] text-[#464C55]">
                   {step.description}
                 </p>
               </div>

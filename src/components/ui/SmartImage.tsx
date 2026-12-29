@@ -46,7 +46,7 @@ export const SmartImage: React.FC<SmartImageProps> = ({
   }
 
   return (
-    <div className={['relative shrink-0 overflow-hidden bg-[#E7F0EC]', className].join(' ')}>
+    <div className={['relative shrink-0 overflow-hidden bg-[#DDE1E5]', className].join(' ')}>
       <img
         src={slot.src}
         alt={slot.alt}

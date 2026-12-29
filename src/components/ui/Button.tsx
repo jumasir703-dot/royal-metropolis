@@ -21,17 +21,17 @@ type ButtonProps =
       React.AnchorHTMLAttributes<HTMLAnchorElement> & { href: string });
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
-  // Bright green surface with dark navy (#071B3A) text for >8:1 WCAG AAA contrast
+  // Scout forest green with crisp white text for strong WCAG AAA contrast
   'primary-green':
-    'bg-[#6CCB3F] text-[#071B3A] hover:bg-[#5ec032] shadow-[0_8px_24px_-6px_rgba(67,176,42,0.45)] font-semibold',
-  // Signature Royal Metropolis gradient with crisp white text and subtle legibility shadow
+    'bg-[#1F5E46] text-white hover:bg-[#174835] shadow-[0_8px_24px_-6px_rgba(31,94,70,0.42)] font-semibold',
+  // Signature uniform gradient (heather sweater grey → deep maroon)
   gradient:
-    'bg-[linear-gradient(135deg,#0A2A6B_0%,#0E8A8F_55%,#43B02A_100%)] text-white [text-shadow:0_1px_5px_rgba(7,27,58,0.6)] hover:brightness-105 shadow-[0_10px_28px_-8px_rgba(10,42,107,0.4)] font-semibold',
+    'bg-[linear-gradient(135deg,#3E444D_0%,#5D646E_52%,#6B1D2F_100%)] text-white [text-shadow:0_1px_5px_rgba(35,39,46,0.6)] hover:brightness-110 shadow-[0_10px_28px_-8px_rgba(62,68,77,0.42)] font-semibold',
   'outline-white':
-    'border border-white/75 text-white bg-white/10 hover:bg-white/20 backdrop-blur-sm font-semibold',
+    'border border-white/80 text-white bg-white/10 hover:bg-white/20 backdrop-blur-sm font-semibold',
   'outline-navy':
-    'border border-[#0A2A6B]/25 text-[#0A2A6B] bg-white hover:border-[#0A2A6B] hover:bg-[#F6FAF8] font-semibold',
-  ghost: 'text-[#0A2A6B] hover:bg-[#0A2A6B]/5 font-medium',
+    'border border-[#5D646E]/35 text-[#23272E] bg-white hover:border-[#5D646E] hover:bg-[#ECEEF0] font-semibold',
+  ghost: 'text-[#3E444D] hover:bg-[#5D646E]/10 font-medium',
 };
 
 const SIZE_CLASSES = {

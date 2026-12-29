@@ -29,7 +29,7 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
       <p
         className={[
           'text-xs font-bold uppercase tracking-[0.14em] mb-3',
-          inverted ? 'text-white/95' : 'text-[#287D19]',
+          inverted ? 'text-white/95' : 'text-[#1F5E46]',
         ].join(' ')}
       >
         {eyebrow}
@@ -37,7 +37,7 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
       <h2
         className={[
           'font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-bold leading-[1.15] [text-wrap:balance]',
-          inverted ? 'text-white' : 'text-[#071B3A]',
+          inverted ? 'text-white' : 'text-[#23272E]',
         ].join(' ')}
       >
         {title}
@@ -54,7 +54,7 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
         <p
           className={[
             'mt-4 text-base sm:text-lg leading-[1.7]',
-            inverted ? 'text-white/90' : 'text-[#314158]',
+            inverted ? 'text-white/90' : 'text-[#3A3F47]',
           ].join(' ')}
         >
           {subtitle}
